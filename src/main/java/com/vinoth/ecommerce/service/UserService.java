@@ -1,6 +1,7 @@
 package com.vinoth.ecommerce.service;
 
 import com.vinoth.ecommerce.entity.User;
+import com.vinoth.ecommerce.exception.UserNotFoundException;
 import com.vinoth.ecommerce.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -23,7 +24,7 @@ public class UserService {
     }
 
     public User updateUser( Long userID, User updateUser){
-        User user=userRepository.findById(userID).orElseThrow(()-> new RuntimeException("User not found with id: " + userID));
+        User user=userRepository.findById(userID).orElseThrow(()-> new UserNotFoundException(userID));
         user.setName(updateUser.getName());
         user.setEmail(updateUser.getEmail());
         user.setPassword(updateUser.getPassword());
@@ -36,7 +37,7 @@ public class UserService {
     }
 
     public User getUserDetails(Long userId){
-        return userRepository.findById(userId).orElseThrow(()-> new RuntimeException("User not found with id: " + userId));
+        return userRepository.findById(userId).orElseThrow(()-> new UserNotFoundException(userId));
 
     }
 

@@ -2,6 +2,8 @@ package com.vinoth.ecommerce.service;
 
 import com.vinoth.ecommerce.entity.Address;
 import com.vinoth.ecommerce.entity.User;
+import com.vinoth.ecommerce.exception.AddressNotFoundException;
+import com.vinoth.ecommerce.exception.UserNotFoundException;
 import com.vinoth.ecommerce.repository.AddressRepository;
 import com.vinoth.ecommerce.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
@@ -29,7 +31,7 @@ public class AddressService {
     public List<Address> getAllAddresses(Long userId) {
 
         userRepository.findById(userId)
-                .orElseThrow(() -> new RuntimeException("User not found"));
+                .orElseThrow(() -> new UserNotFoundException(userId));
 
         return addressRepository.findByUserUserId(userId);
     }
@@ -37,14 +39,14 @@ public class AddressService {
     public Address getAddressById(Long userId, Long addressId) {
 
         return addressRepository.findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new RuntimeException("Address not found"));
+                .orElseThrow(() -> new AddressNotFoundException(addressId));
     }
 
     public Address updateAddress(Long userId, Long addressId, Address updatedAddress) {
 
         Address existingAddress = addressRepository
                 .findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new RuntimeException("Address not found"));
+                .orElseThrow(() -> new AddressNotFoundException(addressId));
 
         existingAddress.setAddressLine(updatedAddress.getAddressLine());
         existingAddress.setCity(updatedAddress.getCity());
@@ -58,7 +60,7 @@ public class AddressService {
 
         Address address = addressRepository
                 .findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new RuntimeException("Address not found"));
+                .orElseThrow(() -> new AddressNotFoundException(addressId));
 
         addressRepository.delete(address);
     }

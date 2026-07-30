@@ -3,6 +3,8 @@ package com.vinoth.ecommerce.service;
 
 import com.vinoth.ecommerce.entity.OrderDetails;
 import com.vinoth.ecommerce.entity.TrackingDetail;
+import com.vinoth.ecommerce.exception.OrderNotFoundException;
+import com.vinoth.ecommerce.exception.TrackingNotFoundException;
 import com.vinoth.ecommerce.repository.OrderRepository;
 import com.vinoth.ecommerce.repository.TrackingDetailRepository;
 import lombok.RequiredArgsConstructor;
@@ -18,7 +20,7 @@ public class TrackingDetailService {
     public TrackingDetail addTrackingDetail(Long userId, Long orderId, TrackingDetail trackingDetail) {
 
         OrderDetails order = orderRepository.findById(orderId)
-                .orElseThrow(() -> new RuntimeException("Order not found"));
+                .orElseThrow(() -> new OrderNotFoundException(orderId));
 
         if (!order.getUser().getUserId().equals(userId)) {
             throw new RuntimeException("Order does not belong to this user");
@@ -32,14 +34,14 @@ public class TrackingDetailService {
     public TrackingDetail getTrackingDetail(Long userId, Long orderId) {
 
         OrderDetails order = orderRepository.findById(orderId)
-                .orElseThrow(() -> new RuntimeException("Order not found"));
+                .orElseThrow(() -> new OrderNotFoundException(orderId));
 
         if (!order.getUser().getUserId().equals(userId)) {
             throw new RuntimeException("Order does not belong to this user");
         }
 
         return trackingDetailRepository.findByOrderDetailsOrderNo(orderId)
-              .orElseThrow(() -> new RuntimeException("Tracking detail not found for this order"));
+              .orElseThrow(() -> new TrackingNotFoundException(orderId));
     }
 
     public TrackingDetail updateTrackingDetail(Long userId, Long orderId, TrackingDetail updatedTrackingDetail) {

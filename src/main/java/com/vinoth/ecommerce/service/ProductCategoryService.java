@@ -2,6 +2,7 @@ package com.vinoth.ecommerce.service;
 
 import java.util.Optional;
 
+import com.vinoth.ecommerce.exception.CategoryNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -24,7 +25,7 @@ public class ProductCategoryService {
 
     public ProductCategory getCategoryById(Long categoryId) {
         Optional<ProductCategory> category = categoryRepository.findById(categoryId);
-        return category.orElseThrow(() -> new RuntimeException("Category not found"));
+        return category.orElseThrow(() -> new CategoryNotFoundException(categoryId));
     }
 
     public ProductCategory updateCategory(Long categoryId, ProductCategory updatedCategory) {
@@ -37,7 +38,7 @@ public class ProductCategoryService {
 
     public void deleteCategory(Long categoryId) {
         if (!categoryRepository.existsById(categoryId)) {
-            throw new RuntimeException("Category not found");
+            throw new CategoryNotFoundException(categoryId);
         }
 
         categoryRepository.deleteById(categoryId);

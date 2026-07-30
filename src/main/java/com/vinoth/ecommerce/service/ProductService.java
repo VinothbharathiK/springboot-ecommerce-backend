@@ -1,5 +1,7 @@
 package com.vinoth.ecommerce.service;
 
+import com.vinoth.ecommerce.exception.CategoryNotFoundException;
+import com.vinoth.ecommerce.exception.ProductNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -20,7 +22,7 @@ public class ProductService {
         Long categoryId = product.getProductCategory().getCategoryId();
 
         ProductCategory category = categoryRepository.findById(categoryId)
-                .orElseThrow(() -> new RuntimeException("Category not found"));
+                .orElseThrow(() -> new CategoryNotFoundException(categoryId));
 
         product.setProductCategory(category);
 
@@ -29,13 +31,13 @@ public class ProductService {
 
     public Product getProductById(Long productId) {
         return productRepository.findById(productId)
-                .orElseThrow(() -> new RuntimeException("Product not found"));
+                .orElseThrow(() -> new ProductNotFoundException(productId));
     }
 
     public Product updateProduct(Long productId, Product updatedProduct) {
 
         Product product = productRepository.findById(productId)
-                .orElseThrow(() -> new RuntimeException("Product not found"));
+                .orElseThrow(() -> new ProductNotFoundException(productId));
 
         product.setName(updatedProduct.getName());
         product.setPrice(updatedProduct.getPrice());
@@ -45,7 +47,7 @@ public class ProductService {
             Long categoryId = updatedProduct.getProductCategory().getCategoryId();
 
             ProductCategory category = categoryRepository.findById(categoryId)
-                    .orElseThrow(() -> new RuntimeException("Category not found"));
+                    .orElseThrow(() -> new CategoryNotFoundException(categoryId));
 
             product.setProductCategory(category);
         }
@@ -56,7 +58,7 @@ public class ProductService {
     public void deleteProduct(Long productId) {
 
         if (!productRepository.existsById(productId)) {
-            throw new RuntimeException("Product not found");
+            throw new ProductNotFoundException(productId);
         }
 
         productRepository.deleteById(productId);

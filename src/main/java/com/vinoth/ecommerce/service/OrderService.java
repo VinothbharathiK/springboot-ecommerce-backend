@@ -3,6 +3,8 @@ package com.vinoth.ecommerce.service;
 import com.vinoth.ecommerce.entity.OrderDetails;
 import com.vinoth.ecommerce.entity.Product;
 import com.vinoth.ecommerce.entity.User;
+import com.vinoth.ecommerce.exception.OrderNotFoundException;
+import com.vinoth.ecommerce.exception.UserNotFoundException;
 import com.vinoth.ecommerce.repository.OrderRepository;
 import com.vinoth.ecommerce.repository.ProductRepository;
 import com.vinoth.ecommerce.repository.UserRepository;
@@ -22,7 +24,7 @@ public class OrderService {
     public OrderDetails createOrder(Long userId, OrderDetails order) {
 
         User user = userRepository.findById(userId)
-                .orElseThrow(() -> new RuntimeException("User not found"));
+                .orElseThrow(() -> new UserNotFoundException(userId));
 
         List<Long> productIds = order.getProducts()
                 .stream()
@@ -40,7 +42,7 @@ public class OrderService {
     public List<OrderDetails> getAllOrders(Long userId) {
 
         userRepository.findById(userId)
-                .orElseThrow(() -> new RuntimeException("User not found"));
+                .orElseThrow(() -> new UserNotFoundException(userId));
 
         return orderRepository.findByUserUserId(userId);
     }
@@ -48,7 +50,7 @@ public class OrderService {
     public OrderDetails getOrderById(Long userId, Long orderId) {
 
         OrderDetails order = orderRepository.findById(orderId)
-                .orElseThrow(() -> new RuntimeException("Order not found"));
+                .orElseThrow(() -> new OrderNotFoundException(orderId));
 
         if (!order.getUser().getUserId().equals(userId)) {
             throw new RuntimeException("Order does not belong to this user");
