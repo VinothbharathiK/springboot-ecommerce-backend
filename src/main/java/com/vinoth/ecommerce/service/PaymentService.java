@@ -7,6 +7,8 @@ import com.vinoth.ecommerce.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 @RequiredArgsConstructor
 public class PaymentService {
@@ -14,9 +16,7 @@ public class PaymentService {
     private final PaymentRepository paymentRepository;
     private final UserRepository userRepository;
 
-    public Payment addPayment(Payment payment) {
-
-        Long userId = payment.getUser().getUserId();
+    public Payment addPayment(Long userId, Payment payment) {
 
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("User not found"));
@@ -26,14 +26,29 @@ public class PaymentService {
         return paymentRepository.save(payment);
     }
 
-    public Payment getPaymentById(Long paymentId) {
-        return paymentRepository.findById(paymentId)
-                .orElseThrow(() -> new RuntimeException("Payment not found"));
+    public List<Payment> getAllPayments(Long userId) {
+
+        userRepository.findById(userId)
+                .orElseThrow(() -> new RuntimeException("User not found"));
+
+        return paymentRepository.findByUserUserId(userId);
     }
 
-    public Payment updatePayment(Long paymentId, Payment updatedPayment) {
+    public Payment getPaymentById(Long userId, Long paymentId) {
 
-        Payment payment = getPaymentById(paymentId);
+        Payment payment = paymentRepository.findById(paymentId)
+                .orElseThrow(() -> new RuntimeException("Payment not found"));
+
+        if (!payment.getUser().getUserId().equals(userId)) {
+            throw new RuntimeException("Payment does not belong to this user");
+        }
+
+        return payment;
+    }
+
+    public Payment updatePayment(Long userId, Long paymentId, Payment updatedPayment) {
+
+        Payment payment = getPaymentById(userId, paymentId);
 
         payment.setMethod(updatedPayment.getMethod());
         payment.setAmount(updatedPayment.getAmount());
@@ -41,12 +56,10 @@ public class PaymentService {
         return paymentRepository.save(payment);
     }
 
-    public void deletePayment(Long paymentId) {
+    public void deletePayment(Long userId, Long paymentId) {
 
-        if (!paymentRepository.existsById(paymentId)) {
-            throw new RuntimeException("Payment not found");
-        }
+        Payment payment = getPaymentById(userId, paymentId);
 
-        paymentRepository.deleteById(paymentId);
+        paymentRepository.delete(payment);
     }
 }

@@ -15,4 +15,6 @@ public interface PaymentRepository extends JpaRepository<Payment, Long> {
     List<Payment> findByMethod(String method);
 
     List<Payment> findByAmountGreaterThan(Double amount);
+
+    List<Payment> findByUserUserId(Long userId);
 }
