@@ -1,0 +1,63 @@
+package com.vinoth.ecommerce.service;
+
+import com.vinoth.ecommerce.entity.OrderDetails;
+import com.vinoth.ecommerce.entity.Product;
+import com.vinoth.ecommerce.entity.User;
+import com.vinoth.ecommerce.repository.OrderRepository;
+import com.vinoth.ecommerce.repository.ProductRepository;
+import com.vinoth.ecommerce.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+@RequiredArgsConstructor
+public class OrderService {
+
+    private final OrderRepository orderRepository;
+    private final UserRepository userRepository;
+    private final ProductRepository productRepository;
+
+    public OrderDetails createOrder(OrderDetails order) {
+
+        User user = userRepository.findById(order.getUser().getUserId())
+                .orElseThrow(() -> new RuntimeException("User not found"));
+
+        List<Long> productIds = order.getProducts()
+                .stream()
+                .map(Product::getProductId)
+                .toList();
+
+        List<Product> products = productRepository.findAllById(productIds);
+
+        order.setUser(user);
+        order.setProducts(products);
+
+        return orderRepository.save(order);
+    }
+
+    public OrderDetails getOrderById(Long orderId) {
+        return orderRepository.findById(orderId)
+                .orElseThrow(() -> new RuntimeException("Order not found"));
+    }
+
+    public OrderDetails updateOrder(Long orderId, OrderDetails updatedOrder) {
+
+        OrderDetails order = getOrderById(orderId);
+
+        order.setOrderAmount(updatedOrder.getOrderAmount());
+        order.setOrderDate(updatedOrder.getOrderDate());
+
+        return orderRepository.save(order);
+    }
+
+    public void deleteOrder(Long orderId) {
+
+        if (!orderRepository.existsById(orderId)) {
+            throw new RuntimeException("Order not found");
+        }
+
+        orderRepository.deleteById(orderId);
+    }
+}
