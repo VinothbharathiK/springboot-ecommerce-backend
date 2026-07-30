@@ -1,5 +1,6 @@
 package com.vinoth.ecommerce.service;
 
+
 import com.vinoth.ecommerce.entity.OrderDetails;
 import com.vinoth.ecommerce.entity.TrackingDetail;
 import com.vinoth.ecommerce.repository.OrderRepository;
@@ -14,38 +15,51 @@ public class TrackingDetailService {
     private final TrackingDetailRepository trackingDetailRepository;
     private final OrderRepository orderRepository;
 
-    public TrackingDetail addTrackingDetail(TrackingDetail trackingDetail) {
+    public TrackingDetail addTrackingDetail(Long userId, Long orderId, TrackingDetail trackingDetail) {
 
-        Long orderNo = trackingDetail.getOrderDetails().getOrderNo();
-
-        OrderDetails order = orderRepository.findById(orderNo)
+        OrderDetails order = orderRepository.findById(orderId)
                 .orElseThrow(() -> new RuntimeException("Order not found"));
+
+        if (!order.getUser().getUserId().equals(userId)) {
+            throw new RuntimeException("Order does not belong to this user");
+        }
 
         trackingDetail.setOrderDetails(order);
 
         return trackingDetailRepository.save(trackingDetail);
     }
 
-    public TrackingDetail getTrackingDetailById(Long trackingId) {
-        return trackingDetailRepository.findById(trackingId)
-                .orElseThrow(() -> new RuntimeException("Tracking detail not found"));
+    public TrackingDetail getTrackingDetail(Long userId, Long orderId) {
+
+        OrderDetails order = orderRepository.findById(orderId)
+                .orElseThrow(() -> new RuntimeException("Order not found"));
+
+        if (!order.getUser().getUserId().equals(userId)) {
+            throw new RuntimeException("Order does not belong to this user");
+        }
+
+        return trackingDetailRepository.findByOrderDetailsOrderNo(orderId)
+              .orElseThrow(() -> new RuntimeException("Tracking detail not found for this order"));
     }
 
-    public TrackingDetail updateTrackingDetail(Long trackingId, TrackingDetail updatedTrackingDetail) {
+    public TrackingDetail updateTrackingDetail(Long userId, Long orderId, TrackingDetail updatedTrackingDetail) {
 
-        TrackingDetail trackingDetail = getTrackingDetailById(trackingId);
+        TrackingDetail trackingDetail = getTrackingDetail(userId, orderId);
 
         trackingDetail.setStatus(updatedTrackingDetail.getStatus());
 
         return trackingDetailRepository.save(trackingDetail);
     }
 
-    public void deleteTrackingDetail(Long trackingId) {
+    public void deleteTrackingDetail(Long userId, Long orderId) {
 
-        if (!trackingDetailRepository.existsById(trackingId)) {
-            throw new RuntimeException("Tracking detail not found");
-        }
+        TrackingDetail trackingDetail = getTrackingDetail(userId, orderId);
 
-        trackingDetailRepository.deleteById(trackingId);
+        OrderDetails order = trackingDetail.getOrderDetails();
+
+        order.setTrackingDetail(null);
+        orderRepository.save(order);
+
+        trackingDetailRepository.delete(trackingDetail);
     }
 }
