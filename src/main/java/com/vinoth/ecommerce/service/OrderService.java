@@ -19,9 +19,9 @@ public class OrderService {
     private final UserRepository userRepository;
     private final ProductRepository productRepository;
 
-    public OrderDetails createOrder(OrderDetails order) {
+    public OrderDetails createOrder(Long userId, OrderDetails order) {
 
-        User user = userRepository.findById(order.getUser().getUserId())
+        User user = userRepository.findById(userId)
                 .orElseThrow(() -> new RuntimeException("User not found"));
 
         List<Long> productIds = order.getProducts()
@@ -37,27 +37,52 @@ public class OrderService {
         return orderRepository.save(order);
     }
 
-    public OrderDetails getOrderById(Long orderId) {
-        return orderRepository.findById(orderId)
-                .orElseThrow(() -> new RuntimeException("Order not found"));
+    public List<OrderDetails> getAllOrders(Long userId) {
+
+        userRepository.findById(userId)
+                .orElseThrow(() -> new RuntimeException("User not found"));
+
+        return orderRepository.findByUserUserId(userId);
     }
 
-    public OrderDetails updateOrder(Long orderId, OrderDetails updatedOrder) {
+    public OrderDetails getOrderById(Long userId, Long orderId) {
 
-        OrderDetails order = getOrderById(orderId);
+        OrderDetails order = orderRepository.findById(orderId)
+                .orElseThrow(() -> new RuntimeException("Order not found"));
+
+        if (!order.getUser().getUserId().equals(userId)) {
+            throw new RuntimeException("Order does not belong to this user");
+        }
+
+        return order;
+    }
+
+    public OrderDetails updateOrder(Long userId, Long orderId, OrderDetails updatedOrder) {
+
+        OrderDetails order = getOrderById(userId, orderId);
 
         order.setOrderAmount(updatedOrder.getOrderAmount());
         order.setOrderDate(updatedOrder.getOrderDate());
 
+        if (updatedOrder.getProducts() != null && !updatedOrder.getProducts().isEmpty()) {
+
+            List<Long> productIds = updatedOrder.getProducts()
+                    .stream()
+                    .map(Product::getProductId)
+                    .toList();
+
+            List<Product> products = productRepository.findAllById(productIds);
+
+            order.setProducts(products);
+        }
+
         return orderRepository.save(order);
     }
 
-    public void deleteOrder(Long orderId) {
+    public void deleteOrder(Long userId, Long orderId) {
 
-        if (!orderRepository.existsById(orderId)) {
-            throw new RuntimeException("Order not found");
-        }
+        OrderDetails order = getOrderById(userId, orderId);
 
-        orderRepository.deleteById(orderId);
+        orderRepository.delete(order);
     }
 }
