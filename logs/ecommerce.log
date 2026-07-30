@@ -459,3 +459,854 @@ Identify and stop the process that's listening on port 8080 or configure this ap
 2026-07-30T16:44:55.052+05:30 DEBUG 23120 --- [ecommerce] [SpringApplicationShutdownHook] org.hibernate.orm.factory                : HHH90020005: Closing factory [0c266d36-1f80-40f0-a1a3-95cf9d63183f]
 2026-07-30T16:44:55.056+05:30  INFO 23120 --- [ecommerce] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
 2026-07-30T16:44:55.060+05:30  INFO 23120 --- [ecommerce] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-07-30 22:48:09 [INFO] c.v.ecommerce.EcommerceApplication - Starting EcommerceApplication using Java 26.0.1 with PID 17148 (D:\Documents - Copy\Projects\Spring\ecommerce\target\classes started by kvino in D:\Documents - Copy\Projects\Spring\ecommerce)
+2026-07-30 22:48:09 [DEBUG] c.v.ecommerce.EcommerceApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-30 22:48:09 [INFO] c.v.ecommerce.EcommerceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-30 22:48:09 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-30 22:48:09 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-30 22:48:10 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-30 22:48:10 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 83 ms. Found 8 JPA repository interfaces.
+2026-07-30 22:48:11 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-30 22:48:11 [INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-30 22:48:11 [INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-30 22:48:11 [INFO] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2321 ms
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@5ebe9e92
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Documents%20-%20Copy/Projects/Spring/ecommerce/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.vinoth.ecommerce.entity.Address
+		com.vinoth.ecommerce.entity.Cart
+		com.vinoth.ecommerce.entity.OrderDetails
+		com.vinoth.ecommerce.entity.Payment
+		com.vinoth.ecommerce.entity.Product
+		com.vinoth.ecommerce.entity.ProductCategory
+		com.vinoth.ecommerce.entity.TrackingDetail
+		com.vinoth.ecommerce.entity.User]
+	Mapping files names []
+	Properties []
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-07-30 22:48:12 [INFO] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.core - HHH000206: 'hibernate.properties' not found
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-07-30 22:48:12 [DEBUG] org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-07-30 22:48:12 [INFO] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-30 22:48:12 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-30 22:48:13 [INFO] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@11ba1290
+2026-07-30 22:48:13 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 18.4
+	major: 18
+	minor: 4
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-07-30 22:48:13 [WARN] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 18.4
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-07-30 22:48:13 [INFO] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ecommerce]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: ecommerce/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-30 22:48:13 [DEBUG] org.hibernate.orm.factory - HHH90020001: Instantiating factory [16f04309-a72d-4bd8-bc01-aece0300b8a2] with settings: {hibernate.format_sql=true, java.specification.version=26, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@27010f79, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Documents - Copy\Projects\Spring\ecommerce\target\classes;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.0\spring-boot-starter-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.0\spring-boot-starter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.0\spring-boot-starter-logging-4.1.0.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-classic\1.5.34\logback-classic-1.5.34.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-core\1.5.34\logback-core-1.5.34.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.4\log4j-to-slf4j-2.25.4.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kvino\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\kvino\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\kvino\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.0\spring-boot-starter-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\kvino\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.0\spring-boot-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.0\spring-boot-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.0\spring-boot-persistence-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-commons\4.1.0\spring-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.0\spring-boot-hibernate-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.0\spring-boot-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\kvino\.m2\repository\org\hibernate\orm\hibernate-core\7.4.1.Final\hibernate-core-7.4.1.Final.jar;C:\Users\kvino\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\kvino\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\kvino\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\kvino\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-orm\7.0.8\spring-orm-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-jpa\4.1.0\spring-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-tx\7.0.8\spring-tx-7.0.8.jar;C:\Users\kvino\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aspects\7.0.8\spring-aspects-7.0.8.jar;C:\Users\kvino\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.0\spring-boot-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.0\spring-boot-sql-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.0\spring-boot-transaction-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-jdbc\7.0.8\spring-jdbc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.1.0\spring-boot-starter-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security\4.1.0\spring-boot-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-config\7.1.0\spring-security-config-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-core\7.1.0\spring-security-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-crypto\7.1.0\spring-security-crypto-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-web\7.1.0\spring-security-web-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-expression\7.0.8\spring-expression-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aop\7.0.8\spring-aop-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-beans\7.0.8\spring-beans-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-core\7.0.8\spring-core-7.0.8.jar;C:\Users\kvino\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\kvino\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-authorization-server\4.1.0\spring-boot-starter-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-authorization-server\4.1.0\spring-boot-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-authorization-server\7.1.0\spring-security-oauth2-authorization-server-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.1.0\spring-security-oauth2-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.1.0\spring-security-oauth2-jose-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-resource-server\7.1.0\spring-security-oauth2-resource-server-7.1.0.jar;C:\Users\kvino\.m2\repository\com\nimbusds\nimbus-jose-jwt\10.9\nimbus-jose-jwt-10.9.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-databind\3.1.4\jackson-databind-3.1.4.jar;C:\Users\kvino\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-core\3.1.4\jackson-core-3.1.4.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.0\spring-boot-starter-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.0\spring-boot-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.22\tomcat-embed-el-11.0.22.jar;C:\Users\kvino\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.0.Final\hibernate-validator-9.1.0.Final.jar;C:\Users\kvino\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\kvino\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\kvino\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.0\spring-boot-starter-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.0\spring-boot-starter-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.0\spring-boot-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.0\spring-boot-starter-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.0\spring-boot-starter-tomcat-runtime-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.22\tomcat-embed-core-11.0.22.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.22\tomcat-embed-websocket-11.0.22.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.0\spring-boot-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.0\spring-boot-http-converter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-web\7.0.8\spring-web-7.0.8.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-observation\1.17.0\micrometer-observation-1.17.0.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-commons\1.17.0\micrometer-commons-1.17.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.0\spring-boot-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.0\spring-boot-servlet-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-webmvc\7.0.8\spring-webmvc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.0\spring-boot-devtools-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot\4.1.0\spring-boot-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-context\7.0.8\spring-context-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.0\spring-boot-autoconfigure-4.1.0.jar;C:\Users\kvino\.m2\repository\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar;C:\Users\kvino\.m2\repository\org\projectlombok\lombok\1.18.46\lombok-1.18.46.jar;C:\Users\kvino\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\kvino\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\kvino\.m2\repository\net\bytebuddy\byte-buddy\1.18.10\byte-buddy-1.18.10.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, catalina.useNaming=false, java.vendor.url=https://java.oracle.com/, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, os.name=Windows 11, java.vm.specification.version=26, APPLICATION_NAME=ecommerce, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), user.country=US, sun.java.launcher=SUN_STANDARD, sun.boot.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin, sun.java.command=com.vinoth.ecommerce.EcommerceApplication, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, user.home=C:\Users\kvino, user.language=en, sun.stderr.encoding=UTF-8, java.specification.vendor=Oracle Corporation, java.version.date=2026-04-21, java.home=C:\Users\kvino\.jdks\openjdk-26.0.1, file.separator=\, java.vm.compressedOopsMode=32-bit, sun.stdout.encoding=UTF-8, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=26.0.1+8-34, user.name=kvino, stdout.encoding=UTF-8, path.separator=;, os.version=10.0, java.runtime.name=OpenJDK Runtime Environment, file.encoding=UTF-8, FILE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.vm.name=OpenJDK 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/ecommerce.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\kvino\AppData\Local\Temp\, catalina.home=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.9539156392038657774, java.version=26.0.1, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Documents - Copy\Projects\Spring\ecommerce, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=17148, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.9539156392038657774, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@4c30143e, native.encoding=Cp1252, java.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\kvino\.local\bin;C:\Users\kvino\AppData\Local\Microsoft\WindowsApps;C:\Users\kvino\AppData\Local\Programs\Microsoft VS Code\bin;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, sharing, java.vm.version=26.0.1+8-34, stdin.encoding=Cp1252, java.rmi.server.randomIDs=true, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-1), CONSOLE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.class.version=70.0, LOGGED_APPLICATION_NAME=[ecommerce] }
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Address]: private accessor [addressLine]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.OrderDetails]: private accessor [orderAmount]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.User]: private accessor [addresses]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Cart]: private accessor [products]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.ProductCategory]: private accessor [name]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.TrackingDetail]: private accessor [orderDetails]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Payment]: private accessor [amount]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Product]: private accessor [carts]
+2026-07-30 22:48:14 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:48:14 [INFO] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [16f04309-a72d-4bd8-bc01-aece0300b8a2] (default)
+2026-07-30 22:48:14 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 22:48:14 [INFO] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-30 22:48:14 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:48:15 [WARN] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-30 22:48:15 [INFO] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-07-30 22:48:16 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-30 22:48:16 [INFO] c.v.ecommerce.EcommerceApplication - Started EcommerceApplication in 8.007 seconds (process running for 9.324)
+2026-07-30 22:57:37 [INFO] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-30 22:57:37 [INFO] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-30 22:57:37 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 22:57:37 [DEBUG] org.hibernate.orm.factory - HHH90020005: Closing factory [16f04309-a72d-4bd8-bc01-aece0300b8a2]
+2026-07-30 22:57:37 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-30 22:57:37 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-30 22:57:44 [INFO] c.v.ecommerce.EcommerceApplication - Starting EcommerceApplication using Java 26.0.1 with PID 23540 (D:\Documents - Copy\Projects\Spring\ecommerce\target\classes started by kvino in D:\Documents - Copy\Projects\Spring\ecommerce)
+2026-07-30 22:57:44 [DEBUG] c.v.ecommerce.EcommerceApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-30 22:57:44 [INFO] c.v.ecommerce.EcommerceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-30 22:57:44 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-30 22:57:44 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-30 22:57:45 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-30 22:57:45 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 85 ms. Found 8 JPA repository interfaces.
+2026-07-30 22:57:46 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-30 22:57:46 [INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-30 22:57:46 [INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-30 22:57:46 [INFO] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2225 ms
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@2ed849d1
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Documents%20-%20Copy/Projects/Spring/ecommerce/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.vinoth.ecommerce.entity.Address
+		com.vinoth.ecommerce.entity.Cart
+		com.vinoth.ecommerce.entity.OrderDetails
+		com.vinoth.ecommerce.entity.Payment
+		com.vinoth.ecommerce.entity.Product
+		com.vinoth.ecommerce.entity.ProductCategory
+		com.vinoth.ecommerce.entity.TrackingDetail
+		com.vinoth.ecommerce.entity.User]
+	Mapping files names []
+	Properties []
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-07-30 22:57:46 [INFO] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.core - HHH000206: 'hibernate.properties' not found
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-07-30 22:57:46 [DEBUG] org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-07-30 22:57:47 [INFO] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-30 22:57:47 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-30 22:57:47 [INFO] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3526ccb0
+2026-07-30 22:57:47 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-30 22:57:47 [DEBUG] org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 18.4
+	major: 18
+	minor: 4
+2026-07-30 22:57:47 [DEBUG] org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-07-30 22:57:47 [WARN] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-30 22:57:47 [DEBUG] org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 18.4
+2026-07-30 22:57:47 [DEBUG] org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-07-30 22:57:47 [DEBUG] org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-07-30 22:57:47 [INFO] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ecommerce]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: ecommerce/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.factory - HHH90020001: Instantiating factory [eafefff6-d04c-4b91-89d7-3162dc140f41] with settings: {hibernate.format_sql=true, java.specification.version=26, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@70d41337, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Documents - Copy\Projects\Spring\ecommerce\target\classes;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.0\spring-boot-starter-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.0\spring-boot-starter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.0\spring-boot-starter-logging-4.1.0.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-classic\1.5.34\logback-classic-1.5.34.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-core\1.5.34\logback-core-1.5.34.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.4\log4j-to-slf4j-2.25.4.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kvino\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\kvino\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\kvino\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.0\spring-boot-starter-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\kvino\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.0\spring-boot-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.0\spring-boot-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.0\spring-boot-persistence-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-commons\4.1.0\spring-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.0\spring-boot-hibernate-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.0\spring-boot-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\kvino\.m2\repository\org\hibernate\orm\hibernate-core\7.4.1.Final\hibernate-core-7.4.1.Final.jar;C:\Users\kvino\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\kvino\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\kvino\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\kvino\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-orm\7.0.8\spring-orm-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-jpa\4.1.0\spring-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-tx\7.0.8\spring-tx-7.0.8.jar;C:\Users\kvino\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aspects\7.0.8\spring-aspects-7.0.8.jar;C:\Users\kvino\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.0\spring-boot-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.0\spring-boot-sql-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.0\spring-boot-transaction-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-jdbc\7.0.8\spring-jdbc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.1.0\spring-boot-starter-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security\4.1.0\spring-boot-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-config\7.1.0\spring-security-config-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-core\7.1.0\spring-security-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-crypto\7.1.0\spring-security-crypto-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-web\7.1.0\spring-security-web-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-expression\7.0.8\spring-expression-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aop\7.0.8\spring-aop-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-beans\7.0.8\spring-beans-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-core\7.0.8\spring-core-7.0.8.jar;C:\Users\kvino\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\kvino\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-authorization-server\4.1.0\spring-boot-starter-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-authorization-server\4.1.0\spring-boot-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-authorization-server\7.1.0\spring-security-oauth2-authorization-server-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.1.0\spring-security-oauth2-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.1.0\spring-security-oauth2-jose-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-resource-server\7.1.0\spring-security-oauth2-resource-server-7.1.0.jar;C:\Users\kvino\.m2\repository\com\nimbusds\nimbus-jose-jwt\10.9\nimbus-jose-jwt-10.9.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-databind\3.1.4\jackson-databind-3.1.4.jar;C:\Users\kvino\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-core\3.1.4\jackson-core-3.1.4.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.0\spring-boot-starter-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.0\spring-boot-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.22\tomcat-embed-el-11.0.22.jar;C:\Users\kvino\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.0.Final\hibernate-validator-9.1.0.Final.jar;C:\Users\kvino\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\kvino\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\kvino\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.0\spring-boot-starter-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.0\spring-boot-starter-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.0\spring-boot-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.0\spring-boot-starter-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.0\spring-boot-starter-tomcat-runtime-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.22\tomcat-embed-core-11.0.22.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.22\tomcat-embed-websocket-11.0.22.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.0\spring-boot-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.0\spring-boot-http-converter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-web\7.0.8\spring-web-7.0.8.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-observation\1.17.0\micrometer-observation-1.17.0.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-commons\1.17.0\micrometer-commons-1.17.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.0\spring-boot-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.0\spring-boot-servlet-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-webmvc\7.0.8\spring-webmvc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.0\spring-boot-devtools-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot\4.1.0\spring-boot-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-context\7.0.8\spring-context-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.0\spring-boot-autoconfigure-4.1.0.jar;C:\Users\kvino\.m2\repository\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar;C:\Users\kvino\.m2\repository\org\projectlombok\lombok\1.18.46\lombok-1.18.46.jar;C:\Users\kvino\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\kvino\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\kvino\.m2\repository\net\bytebuddy\byte-buddy\1.18.10\byte-buddy-1.18.10.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, catalina.useNaming=false, java.vendor.url=https://java.oracle.com/, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, os.name=Windows 11, java.vm.specification.version=26, APPLICATION_NAME=ecommerce, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), user.country=US, sun.java.launcher=SUN_STANDARD, sun.boot.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin, sun.java.command=com.vinoth.ecommerce.EcommerceApplication, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, user.home=C:\Users\kvino, user.language=en, sun.stderr.encoding=UTF-8, java.specification.vendor=Oracle Corporation, java.version.date=2026-04-21, java.home=C:\Users\kvino\.jdks\openjdk-26.0.1, file.separator=\, java.vm.compressedOopsMode=32-bit, sun.stdout.encoding=UTF-8, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=26.0.1+8-34, user.name=kvino, stdout.encoding=UTF-8, path.separator=;, os.version=10.0, java.runtime.name=OpenJDK Runtime Environment, file.encoding=UTF-8, FILE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.vm.name=OpenJDK 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/ecommerce.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\kvino\AppData\Local\Temp\, catalina.home=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.17729859123148918675, java.version=26.0.1, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Documents - Copy\Projects\Spring\ecommerce, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=23540, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.17729859123148918675, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@48c48664, native.encoding=Cp1252, java.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\kvino\.local\bin;C:\Users\kvino\AppData\Local\Microsoft\WindowsApps;C:\Users\kvino\AppData\Local\Programs\Microsoft VS Code\bin;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, sharing, java.vm.version=26.0.1+8-34, stdin.encoding=Cp1252, java.rmi.server.randomIDs=true, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-1), CONSOLE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.class.version=70.0, LOGGED_APPLICATION_NAME=[ecommerce] }
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Address]: private accessor [addressLine]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.OrderDetails]: private accessor [orderAmount]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.User]: private accessor [addresses]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Cart]: private accessor [products]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.ProductCategory]: private accessor [name]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.TrackingDetail]: private accessor [orderDetails]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Payment]: private accessor [amount]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:48 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Product]: private accessor [carts]
+2026-07-30 22:57:48 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 22:57:49 [INFO] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [eafefff6-d04c-4b91-89d7-3162dc140f41] (default)
+2026-07-30 22:57:49 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 22:57:49 [INFO] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 22:57:49 [WARN] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-30 22:57:49 [INFO] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-07-30 22:57:50 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-30 22:57:50 [INFO] c.v.ecommerce.EcommerceApplication - Started EcommerceApplication in 7.372 seconds (process running for 8.26)
+2026-07-30 23:00:38 [INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-30 23:00:38 [INFO] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-30 23:00:38 [INFO] o.s.web.servlet.DispatcherServlet - Completed initialization in 14 ms
+2026-07-30 23:00:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:00:39 [DEBUG] org.hibernate.SQL - 
+    select
+        u1_0.user_id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-07-30 23:00:39 [WARN] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: User already exist, try to login]
+2026-07-30 23:03:43 [INFO] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-30 23:03:43 [INFO] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-30 23:03:43 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:03:43 [DEBUG] org.hibernate.orm.factory - HHH90020005: Closing factory [eafefff6-d04c-4b91-89d7-3162dc140f41]
+2026-07-30 23:03:43 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-30 23:03:43 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-30 23:03:49 [INFO] c.v.ecommerce.EcommerceApplication - Starting EcommerceApplication using Java 26.0.1 with PID 18192 (D:\Documents - Copy\Projects\Spring\ecommerce\target\classes started by kvino in D:\Documents - Copy\Projects\Spring\ecommerce)
+2026-07-30 23:03:49 [DEBUG] c.v.ecommerce.EcommerceApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-30 23:03:49 [INFO] c.v.ecommerce.EcommerceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-30 23:03:50 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-30 23:03:50 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-30 23:03:51 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-30 23:03:51 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 85 ms. Found 8 JPA repository interfaces.
+2026-07-30 23:03:52 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-30 23:03:52 [INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-30 23:03:52 [INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-30 23:03:52 [INFO] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2160 ms
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@3fd7d0d0
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Documents%20-%20Copy/Projects/Spring/ecommerce/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.vinoth.ecommerce.entity.Address
+		com.vinoth.ecommerce.entity.Cart
+		com.vinoth.ecommerce.entity.OrderDetails
+		com.vinoth.ecommerce.entity.Payment
+		com.vinoth.ecommerce.entity.Product
+		com.vinoth.ecommerce.entity.ProductCategory
+		com.vinoth.ecommerce.entity.TrackingDetail
+		com.vinoth.ecommerce.entity.User]
+	Mapping files names []
+	Properties []
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-07-30 23:03:52 [INFO] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.core - HHH000206: 'hibernate.properties' not found
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-07-30 23:03:52 [DEBUG] org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-07-30 23:03:53 [INFO] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-30 23:03:53 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-30 23:03:53 [INFO] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@35104854
+2026-07-30 23:03:53 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-30 23:03:53 [DEBUG] org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 18.4
+	major: 18
+	minor: 4
+2026-07-30 23:03:53 [DEBUG] org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-07-30 23:03:53 [WARN] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-30 23:03:53 [DEBUG] org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 18.4
+2026-07-30 23:03:53 [DEBUG] org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-07-30 23:03:53 [DEBUG] org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-07-30 23:03:53 [INFO] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ecommerce]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: ecommerce/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-30 23:03:54 [DEBUG] org.hibernate.orm.factory - HHH90020001: Instantiating factory [3f2f3a92-7970-4bd8-93c4-f2830da6aaef] with settings: {hibernate.format_sql=true, java.specification.version=26, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@aa9dfe8, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Documents - Copy\Projects\Spring\ecommerce\target\classes;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.0\spring-boot-starter-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.0\spring-boot-starter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.0\spring-boot-starter-logging-4.1.0.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-classic\1.5.34\logback-classic-1.5.34.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-core\1.5.34\logback-core-1.5.34.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.4\log4j-to-slf4j-2.25.4.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kvino\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\kvino\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\kvino\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.0\spring-boot-starter-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\kvino\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.0\spring-boot-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.0\spring-boot-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.0\spring-boot-persistence-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-commons\4.1.0\spring-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.0\spring-boot-hibernate-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.0\spring-boot-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\kvino\.m2\repository\org\hibernate\orm\hibernate-core\7.4.1.Final\hibernate-core-7.4.1.Final.jar;C:\Users\kvino\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\kvino\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\kvino\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\kvino\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-orm\7.0.8\spring-orm-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-jpa\4.1.0\spring-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-tx\7.0.8\spring-tx-7.0.8.jar;C:\Users\kvino\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aspects\7.0.8\spring-aspects-7.0.8.jar;C:\Users\kvino\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.0\spring-boot-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.0\spring-boot-sql-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.0\spring-boot-transaction-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-jdbc\7.0.8\spring-jdbc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.1.0\spring-boot-starter-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security\4.1.0\spring-boot-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-config\7.1.0\spring-security-config-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-core\7.1.0\spring-security-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-crypto\7.1.0\spring-security-crypto-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-web\7.1.0\spring-security-web-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-expression\7.0.8\spring-expression-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aop\7.0.8\spring-aop-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-beans\7.0.8\spring-beans-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-core\7.0.8\spring-core-7.0.8.jar;C:\Users\kvino\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\kvino\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-authorization-server\4.1.0\spring-boot-starter-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-authorization-server\4.1.0\spring-boot-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-authorization-server\7.1.0\spring-security-oauth2-authorization-server-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.1.0\spring-security-oauth2-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.1.0\spring-security-oauth2-jose-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-resource-server\7.1.0\spring-security-oauth2-resource-server-7.1.0.jar;C:\Users\kvino\.m2\repository\com\nimbusds\nimbus-jose-jwt\10.9\nimbus-jose-jwt-10.9.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-databind\3.1.4\jackson-databind-3.1.4.jar;C:\Users\kvino\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-core\3.1.4\jackson-core-3.1.4.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.0\spring-boot-starter-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.0\spring-boot-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.22\tomcat-embed-el-11.0.22.jar;C:\Users\kvino\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.0.Final\hibernate-validator-9.1.0.Final.jar;C:\Users\kvino\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\kvino\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\kvino\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.0\spring-boot-starter-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.0\spring-boot-starter-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.0\spring-boot-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.0\spring-boot-starter-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.0\spring-boot-starter-tomcat-runtime-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.22\tomcat-embed-core-11.0.22.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.22\tomcat-embed-websocket-11.0.22.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.0\spring-boot-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.0\spring-boot-http-converter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-web\7.0.8\spring-web-7.0.8.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-observation\1.17.0\micrometer-observation-1.17.0.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-commons\1.17.0\micrometer-commons-1.17.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.0\spring-boot-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.0\spring-boot-servlet-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-webmvc\7.0.8\spring-webmvc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.0\spring-boot-devtools-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot\4.1.0\spring-boot-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-context\7.0.8\spring-context-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.0\spring-boot-autoconfigure-4.1.0.jar;C:\Users\kvino\.m2\repository\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar;C:\Users\kvino\.m2\repository\org\projectlombok\lombok\1.18.46\lombok-1.18.46.jar;C:\Users\kvino\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\kvino\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\kvino\.m2\repository\net\bytebuddy\byte-buddy\1.18.10\byte-buddy-1.18.10.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, catalina.useNaming=false, java.vendor.url=https://java.oracle.com/, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, os.name=Windows 11, java.vm.specification.version=26, APPLICATION_NAME=ecommerce, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), user.country=US, sun.java.launcher=SUN_STANDARD, sun.boot.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin, sun.java.command=com.vinoth.ecommerce.EcommerceApplication, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, user.home=C:\Users\kvino, user.language=en, sun.stderr.encoding=UTF-8, java.specification.vendor=Oracle Corporation, java.version.date=2026-04-21, java.home=C:\Users\kvino\.jdks\openjdk-26.0.1, file.separator=\, java.vm.compressedOopsMode=32-bit, sun.stdout.encoding=UTF-8, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=26.0.1+8-34, user.name=kvino, stdout.encoding=UTF-8, path.separator=;, os.version=10.0, java.runtime.name=OpenJDK Runtime Environment, file.encoding=UTF-8, FILE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.vm.name=OpenJDK 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/ecommerce.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\kvino\AppData\Local\Temp\, catalina.home=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.9804187674043684191, java.version=26.0.1, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Documents - Copy\Projects\Spring\ecommerce, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=18192, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.9804187674043684191, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@66e8a0ad, native.encoding=Cp1252, java.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\kvino\.local\bin;C:\Users\kvino\AppData\Local\Microsoft\WindowsApps;C:\Users\kvino\AppData\Local\Programs\Microsoft VS Code\bin;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, sharing, java.vm.version=26.0.1+8-34, stdin.encoding=Cp1252, java.rmi.server.randomIDs=true, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-1), CONSOLE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.class.version=70.0, LOGGED_APPLICATION_NAME=[ecommerce] }
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Address]: private accessor [addressLine]
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.OrderDetails]: private accessor [orderAmount]
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.User]: private accessor [addresses]
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:54 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Cart]: private accessor [products]
+2026-07-30 23:03:54 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.ProductCategory]: private accessor [name]
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.TrackingDetail]: private accessor [orderDetails]
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Payment]: private accessor [amount]
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Product]: private accessor [carts]
+2026-07-30 23:03:55 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:03:55 [INFO] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [3f2f3a92-7970-4bd8-93c4-f2830da6aaef] (default)
+2026-07-30 23:03:55 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:03:55 [INFO] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:03:55 [WARN] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-30 23:03:56 [INFO] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-07-30 23:03:57 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-30 23:03:57 [INFO] c.v.ecommerce.EcommerceApplication - Started EcommerceApplication in 8.091 seconds (process running for 8.918)
+2026-07-30 23:04:10 [INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-30 23:04:10 [INFO] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-30 23:04:10 [INFO] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-07-30 23:04:10 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:04:11 [DEBUG] org.hibernate.SQL - 
+    select
+        u1_0.user_id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-07-30 23:04:11 [WARN] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: User already exist, try to login]
+2026-07-30 23:05:45 [INFO] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-30 23:05:45 [INFO] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-30 23:05:45 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:05:45 [DEBUG] org.hibernate.orm.factory - HHH90020005: Closing factory [3f2f3a92-7970-4bd8-93c4-f2830da6aaef]
+2026-07-30 23:05:45 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-30 23:05:45 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-30 23:05:51 [INFO] c.v.ecommerce.EcommerceApplication - Starting EcommerceApplication using Java 26.0.1 with PID 13964 (D:\Documents - Copy\Projects\Spring\ecommerce\target\classes started by kvino in D:\Documents - Copy\Projects\Spring\ecommerce)
+2026-07-30 23:05:51 [DEBUG] c.v.ecommerce.EcommerceApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-30 23:05:51 [INFO] c.v.ecommerce.EcommerceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-30 23:05:51 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-30 23:05:51 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-30 23:05:52 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-30 23:05:52 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 109 ms. Found 8 JPA repository interfaces.
+2026-07-30 23:05:53 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-30 23:05:53 [INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-30 23:05:53 [INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-30 23:05:53 [INFO] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2208 ms
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@2a94489a
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Documents%20-%20Copy/Projects/Spring/ecommerce/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.vinoth.ecommerce.entity.Address
+		com.vinoth.ecommerce.entity.Cart
+		com.vinoth.ecommerce.entity.OrderDetails
+		com.vinoth.ecommerce.entity.Payment
+		com.vinoth.ecommerce.entity.Product
+		com.vinoth.ecommerce.entity.ProductCategory
+		com.vinoth.ecommerce.entity.TrackingDetail
+		com.vinoth.ecommerce.entity.User]
+	Mapping files names []
+	Properties []
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-07-30 23:05:54 [INFO] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.core - HHH000206: 'hibernate.properties' not found
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-07-30 23:05:54 [DEBUG] org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-07-30 23:05:54 [INFO] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-30 23:05:54 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-30 23:05:55 [INFO] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2da152ea
+2026-07-30 23:05:55 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 18.4
+	major: 18
+	minor: 4
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-07-30 23:05:55 [WARN] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 18.4
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-07-30 23:05:55 [INFO] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ecommerce]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: ecommerce/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-30 23:05:55 [DEBUG] org.hibernate.orm.factory - HHH90020001: Instantiating factory [3db63bb3-17ce-4a74-8f1b-9095016d9617] with settings: {hibernate.format_sql=true, java.specification.version=26, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@7b141a3d, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Documents - Copy\Projects\Spring\ecommerce\target\classes;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.0\spring-boot-starter-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.0\spring-boot-starter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.0\spring-boot-starter-logging-4.1.0.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-classic\1.5.34\logback-classic-1.5.34.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-core\1.5.34\logback-core-1.5.34.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.4\log4j-to-slf4j-2.25.4.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kvino\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\kvino\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\kvino\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.0\spring-boot-starter-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\kvino\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.0\spring-boot-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.0\spring-boot-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.0\spring-boot-persistence-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-commons\4.1.0\spring-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.0\spring-boot-hibernate-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.0\spring-boot-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\kvino\.m2\repository\org\hibernate\orm\hibernate-core\7.4.1.Final\hibernate-core-7.4.1.Final.jar;C:\Users\kvino\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\kvino\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\kvino\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\kvino\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-orm\7.0.8\spring-orm-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-jpa\4.1.0\spring-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-tx\7.0.8\spring-tx-7.0.8.jar;C:\Users\kvino\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aspects\7.0.8\spring-aspects-7.0.8.jar;C:\Users\kvino\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.0\spring-boot-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.0\spring-boot-sql-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.0\spring-boot-transaction-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-jdbc\7.0.8\spring-jdbc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.1.0\spring-boot-starter-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security\4.1.0\spring-boot-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-config\7.1.0\spring-security-config-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-core\7.1.0\spring-security-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-crypto\7.1.0\spring-security-crypto-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-web\7.1.0\spring-security-web-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-expression\7.0.8\spring-expression-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aop\7.0.8\spring-aop-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-beans\7.0.8\spring-beans-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-core\7.0.8\spring-core-7.0.8.jar;C:\Users\kvino\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\kvino\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-authorization-server\4.1.0\spring-boot-starter-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-authorization-server\4.1.0\spring-boot-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-authorization-server\7.1.0\spring-security-oauth2-authorization-server-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.1.0\spring-security-oauth2-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.1.0\spring-security-oauth2-jose-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-resource-server\7.1.0\spring-security-oauth2-resource-server-7.1.0.jar;C:\Users\kvino\.m2\repository\com\nimbusds\nimbus-jose-jwt\10.9\nimbus-jose-jwt-10.9.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-databind\3.1.4\jackson-databind-3.1.4.jar;C:\Users\kvino\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-core\3.1.4\jackson-core-3.1.4.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.0\spring-boot-starter-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.0\spring-boot-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.22\tomcat-embed-el-11.0.22.jar;C:\Users\kvino\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.0.Final\hibernate-validator-9.1.0.Final.jar;C:\Users\kvino\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\kvino\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\kvino\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.0\spring-boot-starter-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.0\spring-boot-starter-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.0\spring-boot-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.0\spring-boot-starter-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.0\spring-boot-starter-tomcat-runtime-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.22\tomcat-embed-core-11.0.22.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.22\tomcat-embed-websocket-11.0.22.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.0\spring-boot-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.0\spring-boot-http-converter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-web\7.0.8\spring-web-7.0.8.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-observation\1.17.0\micrometer-observation-1.17.0.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-commons\1.17.0\micrometer-commons-1.17.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.0\spring-boot-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.0\spring-boot-servlet-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-webmvc\7.0.8\spring-webmvc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.0\spring-boot-devtools-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot\4.1.0\spring-boot-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-context\7.0.8\spring-context-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.0\spring-boot-autoconfigure-4.1.0.jar;C:\Users\kvino\.m2\repository\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar;C:\Users\kvino\.m2\repository\org\projectlombok\lombok\1.18.46\lombok-1.18.46.jar;C:\Users\kvino\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\kvino\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\kvino\.m2\repository\net\bytebuddy\byte-buddy\1.18.10\byte-buddy-1.18.10.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, catalina.useNaming=false, java.vendor.url=https://java.oracle.com/, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, os.name=Windows 11, java.vm.specification.version=26, APPLICATION_NAME=ecommerce, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), user.country=US, sun.java.launcher=SUN_STANDARD, sun.boot.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin, sun.java.command=com.vinoth.ecommerce.EcommerceApplication, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, user.home=C:\Users\kvino, user.language=en, sun.stderr.encoding=UTF-8, java.specification.vendor=Oracle Corporation, java.version.date=2026-04-21, java.home=C:\Users\kvino\.jdks\openjdk-26.0.1, file.separator=\, java.vm.compressedOopsMode=32-bit, sun.stdout.encoding=UTF-8, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=26.0.1+8-34, user.name=kvino, stdout.encoding=UTF-8, path.separator=;, os.version=10.0, java.runtime.name=OpenJDK Runtime Environment, file.encoding=UTF-8, FILE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.vm.name=OpenJDK 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/ecommerce.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\kvino\AppData\Local\Temp\, catalina.home=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.2362675439160800125, java.version=26.0.1, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Documents - Copy\Projects\Spring\ecommerce, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=13964, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.2362675439160800125, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@6f971c03, native.encoding=Cp1252, java.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\kvino\.local\bin;C:\Users\kvino\AppData\Local\Microsoft\WindowsApps;C:\Users\kvino\AppData\Local\Programs\Microsoft VS Code\bin;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, sharing, java.vm.version=26.0.1+8-34, stdin.encoding=Cp1252, java.rmi.server.randomIDs=true, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-1), CONSOLE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.class.version=70.0, LOGGED_APPLICATION_NAME=[ecommerce] }
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Address]: private accessor [addressLine]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.OrderDetails]: private accessor [orderAmount]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.User]: private accessor [addresses]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Cart]: private accessor [products]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.ProductCategory]: private accessor [name]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.TrackingDetail]: private accessor [orderDetails]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Payment]: private accessor [amount]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Product]: private accessor [carts]
+2026-07-30 23:05:56 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:05:56 [INFO] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-07-30 23:05:56 [DEBUG] org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [3db63bb3-17ce-4a74-8f1b-9095016d9617] (default)
+2026-07-30 23:05:56 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:05:56 [INFO] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:05:57 [WARN] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-30 23:05:57 [INFO] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-07-30 23:05:58 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-30 23:05:58 [INFO] c.v.ecommerce.EcommerceApplication - Started EcommerceApplication in 7.534 seconds (process running for 8.426)
+2026-07-30 23:06:05 [INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-30 23:06:05 [INFO] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-30 23:06:05 [INFO] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-07-30 23:06:05 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:06:05 [INFO] c.v.ecommerce.service.UserService - ========== REGISTER METHOD CALLED ==========
+2026-07-30 23:06:06 [DEBUG] org.hibernate.SQL - 
+    select
+        u1_0.user_id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-07-30 23:06:06 [WARN] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: User already exist, try to login]
+2026-07-30 23:08:28 [INFO] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-30 23:08:28 [INFO] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-30 23:08:28 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:08:28 [DEBUG] org.hibernate.orm.factory - HHH90020005: Closing factory [3db63bb3-17ce-4a74-8f1b-9095016d9617]
+2026-07-30 23:08:28 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-30 23:08:28 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-30 23:08:33 [INFO] c.v.ecommerce.EcommerceApplication - Starting EcommerceApplication using Java 26.0.1 with PID 20044 (D:\Documents - Copy\Projects\Spring\ecommerce\target\classes started by kvino in D:\Documents - Copy\Projects\Spring\ecommerce)
+2026-07-30 23:08:33 [DEBUG] c.v.ecommerce.EcommerceApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-30 23:08:33 [INFO] c.v.ecommerce.EcommerceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-30 23:08:33 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-30 23:08:33 [INFO] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-30 23:08:34 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-30 23:08:34 [INFO] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 81 ms. Found 8 JPA repository interfaces.
+2026-07-30 23:08:35 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-30 23:08:35 [INFO] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-30 23:08:35 [INFO] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-30 23:08:35 [INFO] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1970 ms
+2026-07-30 23:08:35 [DEBUG] org.hibernate.orm.jpa - HHH008541: PersistenceUnitInfo [
+	name: default
+	persistence provider classname: null
+	classloader: org.springframework.boot.devtools.restart.classloader.RestartClassLoader@23607850
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: HikariDataSource (null)
+	Transaction type: RESOURCE_LOCAL
+	PU root URL: file:/D:/Documents%20-%20Copy/Projects/Spring/ecommerce/target/classes/
+	Shared Cache Mode: UNSPECIFIED
+	Validation Mode: AUTO
+	Jar files URLs []
+	Managed classes names [
+		com.vinoth.ecommerce.entity.Address
+		com.vinoth.ecommerce.entity.Cart
+		com.vinoth.ecommerce.entity.OrderDetails
+		com.vinoth.ecommerce.entity.Payment
+		com.vinoth.ecommerce.entity.Product
+		com.vinoth.ecommerce.entity.ProductCategory
+		com.vinoth.ecommerce.entity.TrackingDetail
+		com.vinoth.ecommerce.entity.User]
+	Mapping files names []
+	Properties []
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.boot.beanvalidation.BeanValidationIntegrator
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.service - HHH010455: Adding integrator: org.hibernate.cache.internal.CollectionCacheInvalidator
+2026-07-30 23:08:36 [INFO] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.core - HHH000206: 'hibernate.properties' not found
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.cache - HHH90001031: Cannot default RegionFactory since no RegionFactory strategies were registered
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.cache - HHH90001029: Second-level cache disabled
+2026-07-30 23:08:36 [INFO] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-30 23:08:36 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-30 23:08:36 [INFO] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7e0f9137
+2026-07-30 23:08:36 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.jdbc - HHH100017: Database:
+	name: PostgreSQL
+	version: 18.4
+	major: 18
+	minor: 4
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.jdbc - HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+2026-07-30 23:08:36 [WARN] org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.dialect - HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 18.4
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.jdbc.lob - HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+2026-07-30 23:08:36 [DEBUG] org.hibernate.orm.jdbc - HHH100122: Using default JDBC fetch size: 0
+2026-07-30 23:08:36 [INFO] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/ecommerce]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.4
+	Default catalog/schema: ecommerce/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.factory - HHH90020001: Instantiating factory [560c2af2-f72a-4c8a-82db-50d03ab2b612] with settings: {hibernate.format_sql=true, java.specification.version=26, sun.cpu.isalist=amd64, hibernate.resource.beans.container=org.springframework.orm.jpa.hibernate.SpringBeanContainer@715600d0, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_HOLD, sun.jnu.encoding=Cp1252, hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect, hibernate.implicit_naming_strategy=org.springframework.boot.hibernate.SpringImplicitNamingStrategy, java.class.path=D:\Documents - Copy\Projects\Spring\ecommerce\target\classes;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.0\spring-boot-starter-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.0\spring-boot-starter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.0\spring-boot-starter-logging-4.1.0.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-classic\1.5.34\logback-classic-1.5.34.jar;C:\Users\kvino\.m2\repository\ch\qos\logback\logback-core\1.5.34\logback-core-1.5.34.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.4\log4j-to-slf4j-2.25.4.jar;C:\Users\kvino\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.4\log4j-api-2.25.4.jar;C:\Users\kvino\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\kvino\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\kvino\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.0\spring-boot-starter-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\kvino\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.0\spring-boot-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.0\spring-boot-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.0\spring-boot-persistence-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-commons\4.1.0\spring-data-commons-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.0\spring-boot-hibernate-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.0\spring-boot-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\kvino\.m2\repository\org\hibernate\orm\hibernate-core\7.4.1.Final\hibernate-core-7.4.1.Final.jar;C:\Users\kvino\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\kvino\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\kvino\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\kvino\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\kvino\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-orm\7.0.8\spring-orm-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\data\spring-data-jpa\4.1.0\spring-data-jpa-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-tx\7.0.8\spring-tx-7.0.8.jar;C:\Users\kvino\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aspects\7.0.8\spring-aspects-7.0.8.jar;C:\Users\kvino\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.0\spring-boot-jdbc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.0\spring-boot-sql-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.0\spring-boot-transaction-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-jdbc\7.0.8\spring-jdbc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.1.0\spring-boot-starter-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security\4.1.0\spring-boot-security-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-config\7.1.0\spring-security-config-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-core\7.1.0\spring-security-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-crypto\7.1.0\spring-security-crypto-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-web\7.1.0\spring-security-web-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-expression\7.0.8\spring-expression-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-aop\7.0.8\spring-aop-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-beans\7.0.8\spring-beans-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-core\7.0.8\spring-core-7.0.8.jar;C:\Users\kvino\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\kvino\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-security-oauth2-authorization-server\4.1.0\spring-boot-starter-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-security-oauth2-authorization-server\4.1.0\spring-boot-security-oauth2-authorization-server-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-authorization-server\7.1.0\spring-security-oauth2-authorization-server-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-core\7.1.0\spring-security-oauth2-core-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-jose\7.1.0\spring-security-oauth2-jose-7.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\security\spring-security-oauth2-resource-server\7.1.0\spring-security-oauth2-resource-server-7.1.0.jar;C:\Users\kvino\.m2\repository\com\nimbusds\nimbus-jose-jwt\10.9\nimbus-jose-jwt-10.9.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-databind\3.1.4\jackson-databind-3.1.4.jar;C:\Users\kvino\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\kvino\.m2\repository\tools\jackson\core\jackson-core\3.1.4\jackson-core-3.1.4.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.0\spring-boot-starter-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.0\spring-boot-validation-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.22\tomcat-embed-el-11.0.22.jar;C:\Users\kvino\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.0.Final\hibernate-validator-9.1.0.Final.jar;C:\Users\kvino\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\kvino\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\kvino\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.0\spring-boot-starter-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.0\spring-boot-starter-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.0\spring-boot-jackson-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.0\spring-boot-starter-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.0\spring-boot-starter-tomcat-runtime-4.1.0.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.22\tomcat-embed-core-11.0.22.jar;C:\Users\kvino\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.22\tomcat-embed-websocket-11.0.22.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.0\spring-boot-tomcat-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.0\spring-boot-http-converter-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-web\7.0.8\spring-web-7.0.8.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-observation\1.17.0\micrometer-observation-1.17.0.jar;C:\Users\kvino\.m2\repository\io\micrometer\micrometer-commons\1.17.0\micrometer-commons-1.17.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.0\spring-boot-webmvc-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.0\spring-boot-servlet-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-webmvc\7.0.8\spring-webmvc-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-devtools\4.1.0\spring-boot-devtools-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot\4.1.0\spring-boot-4.1.0.jar;C:\Users\kvino\.m2\repository\org\springframework\spring-context\7.0.8\spring-context-7.0.8.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.0\spring-boot-autoconfigure-4.1.0.jar;C:\Users\kvino\.m2\repository\org\postgresql\postgresql\42.7.11\postgresql-42.7.11.jar;C:\Users\kvino\.m2\repository\org\projectlombok\lombok\1.18.46\lombok-1.18.46.jar;C:\Users\kvino\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\kvino\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\kvino\.m2\repository\net\bytebuddy\byte-buddy\1.18.10\byte-buddy-1.18.10.jar;C:\Users\kvino\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.0\spring-boot-web-server-4.1.0.jar, java.vm.vendor=Oracle Corporation, sun.arch.data.model=64, user.variant=, catalina.useNaming=false, java.vendor.url=https://java.oracle.com/, user.timezone=Asia/Calcutta, jakarta.persistence.sharedCache.mode=UNSPECIFIED, org.jboss.logging.provider=slf4j, os.name=Windows 11, java.vm.specification.version=26, APPLICATION_NAME=ecommerce, jakarta.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), user.country=US, sun.java.launcher=SUN_STANDARD, sun.boot.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin, sun.java.command=com.vinoth.ecommerce.EcommerceApplication, javax.persistence.nonJtaDataSource=HikariDataSource (HikariPool-1), jdk.debug=release, sun.cpu.endian=little, hibernate.cdi.extensions=true, user.home=C:\Users\kvino, user.language=en, sun.stderr.encoding=UTF-8, java.specification.vendor=Oracle Corporation, java.version.date=2026-04-21, java.home=C:\Users\kvino\.jdks\openjdk-26.0.1, file.separator=\, java.vm.compressedOopsMode=32-bit, sun.stdout.encoding=UTF-8, line.separator=
+, hibernate.persistenceUnitName=default, java.vm.specification.vendor=Oracle Corporation, java.specification.name=Java Platform API Specification, FILE_LOG_CHARSET=UTF-8, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorBuilderImpl, java.awt.headless=true, jakarta.persistence.validation.mode=AUTO, hibernate.hbm2ddl.auto=update, user.script=, sun.management.compiler=HotSpot 64-Bit Tiered Compilers, java.runtime.version=26.0.1+8-34, user.name=kvino, stdout.encoding=UTF-8, path.separator=;, os.version=10.0, java.runtime.name=OpenJDK Runtime Environment, file.encoding=UTF-8, FILE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.vm.name=OpenJDK 64-Bit Server VM, hibernate.show_sql=true, LOG_FILE=logs/ecommerce.log, java.vendor.url.bug=https://bugreport.java.com/bugreport/, java.io.tmpdir=C:\Users\kvino\AppData\Local\Temp\, catalina.home=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.14077908394830542438, java.version=26.0.1, hibernate.physical_naming_strategy=org.hibernate.boot.model.naming.PhysicalNamingStrategySnakeCaseImpl, user.dir=D:\Documents - Copy\Projects\Spring\ecommerce, os.arch=amd64, java.vm.specification.name=Java Virtual Machine Specification, PID=20044, sun.os.patch.level=, CONSOLE_LOG_CHARSET=UTF-8, catalina.base=C:\Users\kvino\AppData\Local\Temp\tomcat.8080.14077908394830542438, hibernate.boot.CfgXmlAccessService.key=org.hibernate.boot.registry.StandardServiceRegistryBuilder$1@5eea61c9, native.encoding=Cp1252, java.library.path=C:\Users\kvino\.jdks\openjdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\kvino\.local\bin;C:\Users\kvino\AppData\Local\Microsoft\WindowsApps;C:\Users\kvino\AppData\Local\Programs\Microsoft VS Code\bin;., stderr.encoding=UTF-8, java.vendor=Oracle Corporation, java.vm.info=mixed mode, sharing, java.vm.version=26.0.1+8-34, stdin.encoding=Cp1252, java.rmi.server.randomIDs=true, sun.io.unicode.encoding=UnicodeLittle, hibernate.archive.scanner=org.hibernate.boot.archive.scan.internal.DisabledScanner, hibernate.connection.datasource=HikariDataSource (HikariPool-1), CONSOLE_LOG_PATTERN=%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n, java.class.version=70.0, LOGGED_APPLICATION_NAME=[ecommerce] }
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Address]: private accessor [addressLine]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Address.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.OrderDetails]: private accessor [orderAmount]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.trackingDetail' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.OrderDetails.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.User]: private accessor [addresses]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.User.cart' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Cart]: private accessor [products]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Cart.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.ProductCategory]: private accessor [name]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.TrackingDetail]: private accessor [orderDetails]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.TrackingDetail.orderDetails' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Payment]: private accessor [amount]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Payment.user' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:37 [DEBUG] org.hibernate.orm.core - HHH000513: Unable to create the ReflectionOptimizer for [com.vinoth.ecommerce.entity.Product]: private accessor [carts]
+2026-07-30 23:08:37 [DEBUG] o.hibernate.orm.bytecode.interceptor - HHH90005905: To-one property 'com.vinoth.ecommerce.entity.Product.productCategory' was mapped with LAZY + NO_PROXY but the class was not enhanced
+2026-07-30 23:08:38 [INFO] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.service - HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.factoryRegistry - HHH020384: Registering SessionFactory [560c2af2-f72a-4c8a-82db-50d03ab2b612] (default)
+2026-07-30 23:08:38 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:08:38 [INFO] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:38 [WARN] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-30 23:08:38 [INFO] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-07-30 23:08:39 [INFO] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-30 23:08:39 [INFO] c.v.ecommerce.EcommerceApplication - Started EcommerceApplication in 6.891 seconds (process running for 7.765)
+2026-07-30 23:08:48 [INFO] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-30 23:08:48 [INFO] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-30 23:08:48 [INFO] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-07-30 23:08:48 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:08:49 [DEBUG] org.hibernate.SQL - 
+    select
+        u1_0.user_id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-07-30 23:08:49 [WARN] c.v.ecommerce.service.UserService - Registration failed. Email already exists: kvinothbharathi1@gmail.com
+2026-07-30 23:08:49 [WARN] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: User already exist, try to login]
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.core - HHH006588: Opening session [tenant=null]
+2026-07-30 23:09:03 [DEBUG] org.hibernate.SQL - 
+    select
+        u1_0.user_id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-07-30 23:09:03 [INFO] c.v.ecommerce.service.UserService - User registering: kvinothbharathi@gmail.com
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.core - HHH006583: Beginning transaction
+2026-07-30 23:09:03 [DEBUG] org.hibernate.SQL - 
+    select
+        nextval('user_id_seq')
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.core - HHH006584: Committing transaction
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.event - HHH90060071: Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.event - HHH90060072: Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.core - Listing entities:
+2026-07-30 23:09:03 [DEBUG] org.hibernate.orm.core - com.vinoth.ecommerce.entity.User{addresses=null, password=null, payments=null, name=Vinoth, orders=null, userId=11, cart=null, email=kvinothbharathi@gmail.com}
+2026-07-30 23:09:03 [DEBUG] org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (email, name, password, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-07-30 23:09:03 [INFO] c.v.ecommerce.service.UserService - User registered: kvinothbharathi@gmail.com
+2026-07-30 23:15:59 [INFO] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-30 23:15:59 [INFO] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-30 23:15:59 [INFO] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-30 23:15:59 [DEBUG] org.hibernate.orm.factory - HHH90020005: Closing factory [560c2af2-f72a-4c8a-82db-50d03ab2b612]
+2026-07-30 23:16:00 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-30 23:16:00 [INFO] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
