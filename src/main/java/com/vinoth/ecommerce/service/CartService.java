@@ -42,10 +42,13 @@ public class CartService {
 
     public void deleteCart(Long cartId) {
 
-        if (!cartRepository.existsById(cartId)) {
-            throw new RuntimeException("Cart not found");
-        }
+        Cart cart = cartRepository.findById(cartId).orElseThrow(() -> new RuntimeException("Cart not found"));
 
-        cartRepository.deleteById(cartId);
+        User user = cart.getUser();
+        user.setCart(null);      // Break the relationship
+
+        userRepository.save(user);
+
+        cartRepository.delete(cart);
     }
 }
