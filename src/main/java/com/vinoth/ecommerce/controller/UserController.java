@@ -1,9 +1,10 @@
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.DtoMapper;
+import com.vinoth.ecommerce.dto.UserDto;
 import com.vinoth.ecommerce.entity.User;
 import com.vinoth.ecommerce.service.UserService;
 import lombok.RequiredArgsConstructor;
-import org.apache.coyote.Response;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -16,15 +17,15 @@ public class UserController {
     private final UserService userService;
 
     @PostMapping("/register")
-    public ResponseEntity<User> registerUser(@RequestBody User user){
+    public ResponseEntity<UserDto> registerUser(@RequestBody User user){
         User savedUser=userService.registerUser(user);
-        return ResponseEntity.status(HttpStatus.CREATED).body(savedUser);
+        return ResponseEntity.status(HttpStatus.CREATED).body(DtoMapper.toUserDto(savedUser));
     }
 
     @PutMapping("/profile/{userId}")
-    public ResponseEntity<User> updateUser(@PathVariable Long userId, @RequestBody User updateUser){
+    public ResponseEntity<UserDto> updateUser(@PathVariable Long userId, @RequestBody User updateUser){
         User updatedUser=userService.updateUser(userId, updateUser);
-        return ResponseEntity.ok(updatedUser);
+        return ResponseEntity.ok(DtoMapper.toUserDto(updatedUser));
     }
 
     @DeleteMapping("/profile/{userId}")
@@ -35,8 +36,8 @@ public class UserController {
     }
 
     @GetMapping("/profile/{userId}")
-    public ResponseEntity<User> getUserDetails(@PathVariable Long userId){
+    public ResponseEntity<UserDto> getUserDetails(@PathVariable Long userId){
         User user=userService.getUserDetails(userId);
-        return ResponseEntity.ok(user);
+        return ResponseEntity.ok(DtoMapper.toUserDto(user));
     }
 }

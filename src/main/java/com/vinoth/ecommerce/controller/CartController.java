@@ -1,5 +1,7 @@
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.CartDto;
+import com.vinoth.ecommerce.dto.DtoMapper;
 import com.vinoth.ecommerce.entity.Cart;
 import com.vinoth.ecommerce.service.CartService;
 import lombok.RequiredArgsConstructor;
@@ -13,19 +15,19 @@ public class CartController {
     private final CartService cartService;
 
     @PostMapping
-    public Cart createCart(@RequestBody Cart cart) {
-        return cartService.createCart(cart);
+    public CartDto createCart(@RequestBody Cart cart) {
+        return DtoMapper.toCartDto(cartService.createCart(cart));
     }
 
     @GetMapping("/{cartId}")
-    public Cart getCartById(@PathVariable Long cartId) {
-        return cartService.getCartById(cartId);
+    public CartDto getCartById(@PathVariable Long cartId) {
+        return DtoMapper.toCartDto(cartService.getCartById(cartId));
     }
 
     @PutMapping("/{cartId}")
-    public Cart updateCart(@PathVariable Long cartId,
-                           @RequestBody Cart cart) {
-        return cartService.updateCart(cartId, cart);
+    public CartDto updateCart(@PathVariable Long cartId,
+                              @RequestBody Cart cart) {
+        return DtoMapper.toCartDto(cartService.updateCart(cartId, cart));
     }
 
     @DeleteMapping("/{cartId}")

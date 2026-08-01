@@ -1,5 +1,7 @@
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.DtoMapper;
+import com.vinoth.ecommerce.dto.ProductDto;
 import com.vinoth.ecommerce.entity.Product;
 import com.vinoth.ecommerce.service.ProductService;
 import lombok.RequiredArgsConstructor;
@@ -13,21 +15,21 @@ public class ProductController {
     private final ProductService productService;
 
     @PostMapping
-    public Product addProduct(@RequestBody Product product) {
+    public ProductDto addProduct(@RequestBody Product product) {
         System.out.println(product.getProductCategory());
         System.out.println(product);
-        return productService.addProduct(product);
+        return DtoMapper.toProductDto(productService.addProduct(product));
     }
 
     @GetMapping("/{productId}")
-    public Product getProductById(@PathVariable Long productId) {
-        return productService.getProductById(productId);
+    public ProductDto getProductById(@PathVariable Long productId) {
+        return DtoMapper.toProductDto(productService.getProductById(productId));
     }
 
     @PutMapping("/{productId}")
-    public Product updateProduct(@PathVariable Long productId,
-                                 @RequestBody Product product) {
-        return productService.updateProduct(productId, product);
+    public ProductDto updateProduct(@PathVariable Long productId,
+                                    @RequestBody Product product) {
+        return DtoMapper.toProductDto(productService.updateProduct(productId, product));
     }
 
     @DeleteMapping("/{productId}")

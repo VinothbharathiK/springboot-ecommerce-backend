@@ -1,5 +1,7 @@
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.DtoMapper;
+import com.vinoth.ecommerce.dto.ProductCategoryDto;
 import com.vinoth.ecommerce.entity.ProductCategory;
 import com.vinoth.ecommerce.service.ProductCategoryService;
 import lombok.RequiredArgsConstructor;
@@ -13,19 +15,19 @@ public class CategoryController {
     private final ProductCategoryService categoryService;
 
     @PostMapping
-    public ProductCategory addCategory(@RequestBody ProductCategory category) {
-        return categoryService.addCategory(category);
+    public ProductCategoryDto addCategory(@RequestBody ProductCategory category) {
+        return DtoMapper.toProductCategoryDto(categoryService.addCategory(category));
     }
 
     @GetMapping("/{categoryId}")
-    public ProductCategory getCategoryById(@PathVariable Long categoryId) {
-        return categoryService.getCategoryById(categoryId);
+    public ProductCategoryDto getCategoryById(@PathVariable Long categoryId) {
+        return DtoMapper.toProductCategoryDto(categoryService.getCategoryById(categoryId));
     }
 
     @PutMapping("/{categoryId}")
-    public ProductCategory updateCategory(@PathVariable Long categoryId,
-                                          @RequestBody ProductCategory category) {
-        return categoryService.updateCategory(categoryId, category);
+    public ProductCategoryDto updateCategory(@PathVariable Long categoryId,
+                                             @RequestBody ProductCategory category) {
+        return DtoMapper.toProductCategoryDto(categoryService.updateCategory(categoryId, category));
     }
 
     @DeleteMapping("/{categoryId}")

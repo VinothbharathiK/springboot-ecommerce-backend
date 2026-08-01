@@ -1,5 +1,7 @@
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.AddressDto;
+import com.vinoth.ecommerce.dto.DtoMapper;
 import com.vinoth.ecommerce.entity.Address;
 import com.vinoth.ecommerce.service.AddressService;
 import lombok.RequiredArgsConstructor;
@@ -15,27 +17,30 @@ public class AddressController {
     private final AddressService addressService;
 
     @PostMapping
-    public Address addAddress(@PathVariable Long userId,
-                              @RequestBody Address address) {
-        return addressService.addAddress(userId, address);
+    public AddressDto addAddress(@PathVariable Long userId,
+                                 @RequestBody Address address) {
+        return DtoMapper.toAddressDto(addressService.addAddress(userId, address));
     }
 
     @GetMapping
-    public List<Address> getAllAddresses(@PathVariable Long userId) {
-        return addressService.getAllAddresses(userId);
+    public List<AddressDto> getAllAddresses(@PathVariable Long userId) {
+        return addressService.getAllAddresses(userId)
+                .stream()
+                .map(DtoMapper::toAddressDto)
+                .toList();
     }
 
     @GetMapping("/{addressId}")
-    public Address getAddressById(@PathVariable Long userId,
-                                  @PathVariable Long addressId) {
-        return addressService.getAddressById(userId, addressId);
+    public AddressDto getAddressById(@PathVariable Long userId,
+                                     @PathVariable Long addressId) {
+        return DtoMapper.toAddressDto(addressService.getAddressById(userId, addressId));
     }
 
     @PutMapping("/{addressId}")
-    public Address updateAddress(@PathVariable Long userId,
-                                 @PathVariable Long addressId,
-                                 @RequestBody Address address) {
-        return addressService.updateAddress(userId, addressId, address);
+    public AddressDto updateAddress(@PathVariable Long userId,
+                                    @PathVariable Long addressId,
+                                    @RequestBody Address address) {
+        return DtoMapper.toAddressDto(addressService.updateAddress(userId, addressId, address));
     }
 
     @DeleteMapping("/{addressId}")

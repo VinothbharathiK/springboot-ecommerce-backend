@@ -2,6 +2,8 @@
 
 package com.vinoth.ecommerce.controller;
 
+import com.vinoth.ecommerce.dto.DtoMapper;
+import com.vinoth.ecommerce.dto.TrackingDetailDto;
 import com.vinoth.ecommerce.entity.TrackingDetail;
 import com.vinoth.ecommerce.service.TrackingDetailService;
 import lombok.RequiredArgsConstructor;
@@ -15,23 +17,23 @@ public class TrackingDetailsController {
     private final TrackingDetailService trackingDetailService;
 
     @PostMapping
-    public TrackingDetail addTrackingDetail(@PathVariable Long userId,
-                                            @PathVariable Long orderId,
-                                            @RequestBody TrackingDetail trackingDetail) {
-        return trackingDetailService.addTrackingDetail(userId, orderId, trackingDetail);
+    public TrackingDetailDto addTrackingDetail(@PathVariable Long userId,
+                                               @PathVariable Long orderId,
+                                               @RequestBody TrackingDetail trackingDetail) {
+        return DtoMapper.toTrackingDetailDto(trackingDetailService.addTrackingDetail(userId, orderId, trackingDetail));
     }
 
     @GetMapping
-    public TrackingDetail getTrackingDetail(@PathVariable Long userId,
-                                            @PathVariable Long orderId) {
-        return trackingDetailService.getTrackingDetail(userId, orderId);
+    public TrackingDetailDto getTrackingDetail(@PathVariable Long userId,
+                                               @PathVariable Long orderId) {
+        return DtoMapper.toTrackingDetailDto(trackingDetailService.getTrackingDetail(userId, orderId));
     }
 
     @PutMapping
-    public TrackingDetail updateTrackingDetail(@PathVariable Long userId,
-                                               @PathVariable Long orderId,
-                                               @RequestBody TrackingDetail trackingDetail) {
-        return trackingDetailService.updateTrackingDetail(userId, orderId, trackingDetail);
+    public TrackingDetailDto updateTrackingDetail(@PathVariable Long userId,
+                                                  @PathVariable Long orderId,
+                                                  @RequestBody TrackingDetail trackingDetail) {
+        return DtoMapper.toTrackingDetailDto(trackingDetailService.updateTrackingDetail(userId, orderId, trackingDetail));
     }
 
     @DeleteMapping
