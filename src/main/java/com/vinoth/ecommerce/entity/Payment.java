@@ -1,11 +1,11 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.Getter;
 import lombok.Setter;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Data
@@ -18,9 +18,13 @@ public class Payment {
     private Long paymentId;
     private String method;
     private Double amount;
-    
+    private LocalDateTime paymentDate;
+
     @ManyToOne
     @JoinColumn(name = "user_id")
-    @JsonBackReference("user-payment")
     private User user;
+
+    @OneToOne
+    @JoinColumn(name = "order_no", unique = true)
+    private OrderDetails orderDetails;
 }

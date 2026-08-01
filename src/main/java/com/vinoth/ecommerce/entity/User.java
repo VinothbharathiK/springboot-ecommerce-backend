@@ -1,7 +1,5 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -28,19 +26,15 @@ public class User {
     private String password;
 
     @OneToMany(mappedBy = "user")
-    @JsonManagedReference("user-address")
     private List<Address> addresses;
 
     @OneToMany(mappedBy = "user")
-    @JsonManagedReference("user-payment")
     private List<Payment> payments;
 
     @OneToOne(mappedBy = "user")
-    @JsonManagedReference("user-cart")
     private Cart cart;
 
     @OneToMany(mappedBy = "user")
-    @JsonManagedReference("user-order")
     private List<OrderDetails> orders;
 
 }

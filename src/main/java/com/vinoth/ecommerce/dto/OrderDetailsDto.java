@@ -15,8 +15,10 @@ import java.util.List;
 public class OrderDetailsDto {
 
     private Long orderNo;
+    private Long cartId;
     private Double orderAmount;
     private LocalDate orderDate;
     private List<Long> productIds;
+    private Long paymentId;
     private Long trackingId;
 }

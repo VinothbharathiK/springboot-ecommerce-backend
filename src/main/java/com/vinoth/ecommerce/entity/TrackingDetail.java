@@ -1,6 +1,5 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.Getter;
@@ -19,6 +18,5 @@ public class TrackingDetail {
 
     @OneToOne
     @JoinColumn(name = "order_details_id")
-    @JsonIgnore
     private OrderDetails orderDetails;
 }

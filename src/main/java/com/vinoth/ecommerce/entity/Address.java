@@ -1,7 +1,5 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -26,6 +24,5 @@ public class Address {
 
     @ManyToOne
     @JoinColumn(name = "user_id")
-    @JsonBackReference("user-address")
     private User user;
 }

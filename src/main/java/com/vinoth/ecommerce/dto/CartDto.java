@@ -16,4 +16,5 @@ public class CartDto {
     private Long cartId;
     private Long userId;
     private List<Long> productIds;
+    private Double totalAmount;
 }

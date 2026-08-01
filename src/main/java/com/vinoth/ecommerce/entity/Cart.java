@@ -1,20 +1,12 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.fasterxml.jackson.annotation.JsonIgnore;
-import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
-import jakarta.persistence.criteria.Order;
 import lombok.Data;
-import lombok.Getter;
-import lombok.Setter;
 
 import java.util.List;
 
 @Entity
 @Data
-@Getter
-@Setter
 public class Cart {
 
     @Id
@@ -22,8 +14,7 @@ public class Cart {
     private Long cartId;
 
     @OneToOne
-    @JoinColumn(name = "user_id")
-    @JsonBackReference("user-cart")
+    @JoinColumn(name = "user_id", unique = true)
     private User user;
 
     @ManyToMany
@@ -33,4 +24,6 @@ public class Cart {
             inverseJoinColumns = @JoinColumn(name = "product_id")
     )
     private List<Product> products;
+
+    private Double totalAmount;
 }

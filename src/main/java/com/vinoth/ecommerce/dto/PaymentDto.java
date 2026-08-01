@@ -5,6 +5,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.time.LocalDateTime;
+
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
@@ -14,4 +16,6 @@ public class PaymentDto {
     private Long paymentId;
     private String method;
     private Double amount;
+    private LocalDateTime paymentDate;
+    private Long orderNo;
 }

@@ -39,7 +39,8 @@ public final class DtoMapper {
         return new CartDto(
                 cart.getCartId(),
                 userId,
-                productIds(cart.getProducts())
+                productIds(cart.getProducts()),
+                cart.getTotalAmount()
         );
     }
 
@@ -49,11 +50,15 @@ public final class DtoMapper {
         }
 
         Long trackingId = order.getTrackingDetail() == null ? null : order.getTrackingDetail().getTrackingId();
+        Long paymentId = order.getPayment() == null ? null : order.getPayment().getPaymentId();
+        Cart cart = order.getCart();
         return new OrderDetailsDto(
                 order.getOrderNo(),
-                order.getOrderAmount(),
+                cart == null ? null : cart.getCartId(),
+                cart == null ? null : cart.getTotalAmount(),
                 order.getOrderDate(),
-                productIds(order.getProducts()),
+                cart == null ? List.of() : productIds(cart.getProducts()),
+                paymentId,
                 trackingId
         );
     }
@@ -66,7 +71,9 @@ public final class DtoMapper {
         return new PaymentDto(
                 payment.getPaymentId(),
                 payment.getMethod(),
-                payment.getAmount()
+                payment.getAmount(),
+                payment.getPaymentDate(),
+                payment.getOrderDetails() == null ? null : payment.getOrderDetails().getOrderNo()
         );
     }
 

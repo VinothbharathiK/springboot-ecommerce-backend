@@ -15,9 +15,5 @@ public interface OrderRepository extends JpaRepository<OrderDetails, Long> {
 
     List<OrderDetails> findByOrderDate(LocalDate orderDate);
 
-    List<OrderDetails> findByOrderAmountGreaterThan(Double amount);
-
-    List<OrderDetails> findByOrderAmountBetween(Double min, Double max);
-
     List<OrderDetails> findByUserUserId(Long userId);
 }

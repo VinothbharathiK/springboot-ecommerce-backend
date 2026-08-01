@@ -4,11 +4,11 @@ import com.vinoth.ecommerce.entity.Cart;
 
 public interface CartService {
 
-    Cart createCart(Cart cart);
+    Cart createCart(Long userId, Cart cart);
 
-    Cart getCartById(Long cartId);
+    Cart getCartById(Long userId, Long cartId);
 
-    Cart updateCart(Long cartId, Cart updatedCart);
+    Cart updateCart(Long userId, Long cartId, Cart updatedCart);
 
-    void deleteCart(Long cartId);
+    void deleteCart(Long userId, Long cartId);
 }

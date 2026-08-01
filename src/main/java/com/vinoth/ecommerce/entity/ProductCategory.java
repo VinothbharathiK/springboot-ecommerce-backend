@@ -1,6 +1,5 @@
 package com.vinoth.ecommerce.entity;
 
-import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.Getter;
@@ -20,6 +19,5 @@ public class ProductCategory {
     private String name;
 
     @OneToMany(mappedBy = "productCategory")
-    @JsonManagedReference("category-products")
     private List<Product> products;
 }

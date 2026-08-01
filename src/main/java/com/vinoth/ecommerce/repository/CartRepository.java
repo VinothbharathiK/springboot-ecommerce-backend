@@ -12,5 +12,7 @@ public interface CartRepository extends JpaRepository<Cart, Long> {
 
     Optional<Cart> findByUser(User user);
 
+    Optional<Cart> findByUserUserId(Long userId);
+
     boolean existsByUser(User user);
 }

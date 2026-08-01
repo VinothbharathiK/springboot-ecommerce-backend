@@ -5,6 +5,7 @@ import com.vinoth.ecommerce.exception.CategoryNotFoundException;
 import com.vinoth.ecommerce.repository.ProductCategoryRepository;
 import com.vinoth.ecommerce.service.ProductCategoryService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;

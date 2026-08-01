@@ -1,12 +1,13 @@
 package com.vinoth.ecommerce.service.impl;
 
+import com.vinoth.ecommerce.entity.Cart;
 import com.vinoth.ecommerce.entity.OrderDetails;
-import com.vinoth.ecommerce.entity.Product;
 import com.vinoth.ecommerce.entity.User;
+import com.vinoth.ecommerce.exception.CartNotFoundException;
 import com.vinoth.ecommerce.exception.OrderNotFoundException;
 import com.vinoth.ecommerce.exception.UserNotFoundException;
+import com.vinoth.ecommerce.repository.CartRepository;
 import com.vinoth.ecommerce.repository.OrderRepository;
-import com.vinoth.ecommerce.repository.ProductRepository;
 import com.vinoth.ecommerce.repository.UserRepository;
 import com.vinoth.ecommerce.service.OrderService;
 import lombok.RequiredArgsConstructor;
@@ -20,7 +21,7 @@ public class OrderServiceImpl implements OrderService {
 
     private final OrderRepository orderRepository;
     private final UserRepository userRepository;
-    private final ProductRepository productRepository;
+    private final CartRepository cartRepository;
 
     @Override
     public OrderDetails createOrder(Long userId, OrderDetails order) {
@@ -28,15 +29,8 @@ public class OrderServiceImpl implements OrderService {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new UserNotFoundException(userId));
 
-        List<Long> productIds = order.getProducts()
-                .stream()
-                .map(Product::getProductId)
-                .toList();
-
-        List<Product> products = productRepository.findAllById(productIds);
-
         order.setUser(user);
-        order.setProducts(products);
+        order.setCart(resolveCart(userId, order));
 
         return orderRepository.save(order);
     }
@@ -68,19 +62,8 @@ public class OrderServiceImpl implements OrderService {
 
         OrderDetails order = getOrderById(userId, orderId);
 
-        order.setOrderAmount(updatedOrder.getOrderAmount());
-        order.setOrderDate(updatedOrder.getOrderDate());
-
-        if (updatedOrder.getProducts() != null && !updatedOrder.getProducts().isEmpty()) {
-
-            List<Long> productIds = updatedOrder.getProducts()
-                    .stream()
-                    .map(Product::getProductId)
-                    .toList();
-
-            List<Product> products = productRepository.findAllById(productIds);
-
-            order.setProducts(products);
+        if (updatedOrder.getCart() != null) {
+            order.setCart(resolveCart(userId, updatedOrder));
         }
 
         return orderRepository.save(order);
@@ -92,5 +75,19 @@ public class OrderServiceImpl implements OrderService {
         OrderDetails order = getOrderById(userId, orderId);
 
         orderRepository.delete(order);
+    }
+
+    private Cart resolveCart(Long userId, OrderDetails order) {
+        Long cartId = order.getCart() == null ? null : order.getCart().getCartId();
+
+        Cart cart = cartId == null
+                ? cartRepository.findByUserUserId(userId).orElseThrow(() -> new CartNotFoundException(null))
+                : cartRepository.findById(cartId).orElseThrow(() -> new CartNotFoundException(cartId));
+
+        if (!cart.getUser().getUserId().equals(userId)) {
+            throw new RuntimeException("Cart does not belong to this user");
+        }
+
+        return cart;
     }
 }

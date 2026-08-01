@@ -12,7 +12,4 @@ public interface PaymentService {
 
     Payment getPaymentById(Long userId, Long paymentId);
 
-    Payment updatePayment(Long userId, Long paymentId, Payment updatedPayment);
-
-    void deletePayment(Long userId, Long paymentId);
 }

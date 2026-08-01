@@ -25,17 +25,5 @@ public class PaymentController {
         return DtoMapper.toPaymentDto(paymentService.getPaymentById(userId, paymentId));
     }
 
-    @PutMapping("/{paymentId}")
-    public PaymentDto updatePayment(@PathVariable Long userId,
-                                    @PathVariable Long paymentId,
-                                    @RequestBody Payment payment) {
-        return DtoMapper.toPaymentDto(paymentService.updatePayment(userId, paymentId, payment));
-    }
 
-    @DeleteMapping("/{paymentId}")
-    public String deletePayment(@PathVariable Long userId,
-                              @PathVariable Long paymentId) {
-        paymentService.deletePayment(userId, paymentId);
-        return "Payment deleted Succesfully";
-    }
 }
