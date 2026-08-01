@@ -8,6 +8,7 @@ import com.vinoth.ecommerce.dto.PaymentDto;
 import com.vinoth.ecommerce.dto.ProductCategoryDto;
 import com.vinoth.ecommerce.dto.ProductDto;
 import com.vinoth.ecommerce.dto.UserDto;
+import com.vinoth.ecommerce.entity.TrackingDetail;
 
 import java.util.List;
 
@@ -28,6 +29,12 @@ public interface AdminService {
     void deleteCategory(Long categoryId);
 
     List<OrderDetailsDto> getAllOrders();
+
+    TrackingDetail addTrackingDetail(Long orderId, TrackingDetail trackingDetail);
+
+    TrackingDetail updateTrackingDetail(Long orderId, TrackingDetail trackingDetail);
+
+    void deleteTrackingDetail(Long orderId);
 
     List<PaymentDto> getAllPayments();
 

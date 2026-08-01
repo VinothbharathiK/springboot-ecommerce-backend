@@ -33,6 +33,17 @@ public class TrackingDetailServiceImpl implements TrackingDetailService {
     }
 
     @Override
+    public TrackingDetail addTrackingDetail(Long orderId, TrackingDetail trackingDetail) {
+
+        OrderDetails order = orderRepository.findById(orderId)
+                .orElseThrow(() -> new OrderNotFoundException(orderId));
+
+        trackingDetail.setOrderDetails(order);
+
+        return trackingDetailRepository.save(trackingDetail);
+    }
+
+    @Override
     public TrackingDetail getTrackingDetail(Long userId, Long orderId) {
 
         OrderDetails order = orderRepository.findById(orderId)
@@ -57,9 +68,34 @@ public class TrackingDetailServiceImpl implements TrackingDetailService {
     }
 
     @Override
+    public TrackingDetail updateTrackingDetail(Long orderId, TrackingDetail updatedTrackingDetail) {
+
+        TrackingDetail trackingDetail = trackingDetailRepository.findByOrderDetailsOrderNo(orderId)
+                .orElseThrow(() -> new TrackingNotFoundException(orderId));
+
+        trackingDetail.setStatus(updatedTrackingDetail.getStatus());
+
+        return trackingDetailRepository.save(trackingDetail);
+    }
+
+    @Override
     public void deleteTrackingDetail(Long userId, Long orderId) {
 
         TrackingDetail trackingDetail = getTrackingDetail(userId, orderId);
+
+        OrderDetails order = trackingDetail.getOrderDetails();
+
+        order.setTrackingDetail(null);
+        orderRepository.save(order);
+
+        trackingDetailRepository.delete(trackingDetail);
+    }
+
+    @Override
+    public void deleteTrackingDetail(Long orderId) {
+
+        TrackingDetail trackingDetail = trackingDetailRepository.findByOrderDetailsOrderNo(orderId)
+                .orElseThrow(() -> new TrackingNotFoundException(orderId));
 
         OrderDetails order = trackingDetail.getOrderDetails();
 

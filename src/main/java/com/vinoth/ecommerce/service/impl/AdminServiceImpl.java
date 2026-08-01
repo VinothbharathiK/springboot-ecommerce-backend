@@ -9,6 +9,7 @@ import com.vinoth.ecommerce.dto.PaymentDto;
 import com.vinoth.ecommerce.dto.ProductCategoryDto;
 import com.vinoth.ecommerce.dto.ProductDto;
 import com.vinoth.ecommerce.dto.UserDto;
+import com.vinoth.ecommerce.entity.TrackingDetail;
 import com.vinoth.ecommerce.entity.User;
 import com.vinoth.ecommerce.exception.CategoryNotFoundException;
 import com.vinoth.ecommerce.exception.ProductNotFoundException;
@@ -21,6 +22,7 @@ import com.vinoth.ecommerce.repository.ProductCategoryRepository;
 import com.vinoth.ecommerce.repository.ProductRepository;
 import com.vinoth.ecommerce.repository.UserRepository;
 import com.vinoth.ecommerce.service.AdminService;
+import com.vinoth.ecommerce.service.TrackingDetailService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -37,6 +39,7 @@ public class AdminServiceImpl implements AdminService {
     private final PaymentRepository paymentRepository;
     private final CartRepository cartRepository;
     private final AddressRepository addressRepository;
+    private final TrackingDetailService trackingDetailService;
 
     @Override
     public List<UserDto> getAllUsers() {
@@ -128,6 +131,21 @@ public class AdminServiceImpl implements AdminService {
                 .stream()
                 .map(DtoMapper::toOrderDetailsDto)
                 .toList();
+    }
+
+    @Override
+    public TrackingDetail addTrackingDetail(Long orderId, TrackingDetail trackingDetail) {
+        return trackingDetailService.addTrackingDetail(orderId, trackingDetail);
+    }
+
+    @Override
+    public TrackingDetail updateTrackingDetail(Long orderId, TrackingDetail trackingDetail) {
+        return trackingDetailService.updateTrackingDetail(orderId, trackingDetail);
+    }
+
+    @Override
+    public void deleteTrackingDetail(Long orderId) {
+        trackingDetailService.deleteTrackingDetail(orderId);
     }
 
     @Override

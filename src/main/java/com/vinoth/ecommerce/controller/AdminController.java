@@ -7,12 +7,18 @@ import com.vinoth.ecommerce.dto.OrderDetailsDto;
 import com.vinoth.ecommerce.dto.PaymentDto;
 import com.vinoth.ecommerce.dto.ProductCategoryDto;
 import com.vinoth.ecommerce.dto.ProductDto;
+import com.vinoth.ecommerce.dto.TrackingDetailDto;
 import com.vinoth.ecommerce.dto.UserDto;
+import com.vinoth.ecommerce.dto.DtoMapper;
+import com.vinoth.ecommerce.entity.TrackingDetail;
 import com.vinoth.ecommerce.service.AdminService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -66,6 +72,24 @@ public class AdminController {
     @GetMapping("/orders")
     public List<OrderDetailsDto> getAllOrders() {
         return adminService.getAllOrders();
+    }
+
+    @PostMapping("/orders/{orderId}/tracking")
+    public TrackingDetailDto addTrackingDetail(@PathVariable Long orderId,
+                                               @RequestBody TrackingDetail trackingDetail) {
+        return DtoMapper.toTrackingDetailDto(adminService.addTrackingDetail(orderId, trackingDetail));
+    }
+
+    @PutMapping("/orders/{orderId}/tracking")
+    public TrackingDetailDto updateTrackingDetail(@PathVariable Long orderId,
+                                                  @RequestBody TrackingDetail trackingDetail) {
+        return DtoMapper.toTrackingDetailDto(adminService.updateTrackingDetail(orderId, trackingDetail));
+    }
+
+    @DeleteMapping("/orders/{orderId}/tracking")
+    public String deleteTrackingDetail(@PathVariable Long orderId) {
+        adminService.deleteTrackingDetail(orderId);
+        return "Tracking detail deleted successfully";
     }
 
     @GetMapping("/payments")
