@@ -44,8 +44,9 @@ public class AddressController {
     }
 
     @DeleteMapping("/{addressId}")
-    public void deleteAddress(@PathVariable Long userId,
+    public String deleteAddress(@PathVariable Long userId,
                               @PathVariable Long addressId) {
         addressService.deleteAddress(userId, addressId);
+        return "Address deleted successfully";
     }
 }

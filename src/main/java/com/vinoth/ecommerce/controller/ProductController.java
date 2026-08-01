@@ -16,8 +16,6 @@ public class ProductController {
 
     @PostMapping
     public ProductDto addProduct(@RequestBody Product product) {
-        System.out.println(product.getProductCategory());
-        System.out.println(product);
         return DtoMapper.toProductDto(productService.addProduct(product));
     }
 

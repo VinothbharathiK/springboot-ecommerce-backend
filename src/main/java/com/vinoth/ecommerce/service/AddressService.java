@@ -1,67 +1,18 @@
 package com.vinoth.ecommerce.service;
 
 import com.vinoth.ecommerce.entity.Address;
-import com.vinoth.ecommerce.entity.User;
-import com.vinoth.ecommerce.exception.AddressNotFoundException;
-import com.vinoth.ecommerce.exception.UserNotFoundException;
-import com.vinoth.ecommerce.repository.AddressRepository;
-import com.vinoth.ecommerce.repository.UserRepository;
-import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-@Service
-@RequiredArgsConstructor
-public class AddressService {
+public interface AddressService {
 
-    private final UserRepository userRepository;
-    private final AddressRepository addressRepository;
+    Address addAddress(Long userId, Address address);
 
-    public Address addAddress(Long userId, Address address) {
+    List<Address> getAllAddresses(Long userId);
 
-        User user = userRepository.findById(userId)
-                .orElseThrow(() -> new RuntimeException("User not found"));
+    Address getAddressById(Long userId, Long addressId);
 
-        address.setUser(user);
+    Address updateAddress(Long userId, Long addressId, Address updatedAddress);
 
-        return addressRepository.save(address);
-    }
-
-    public List<Address> getAllAddresses(Long userId) {
-
-        userRepository.findById(userId)
-                .orElseThrow(() -> new UserNotFoundException(userId));
-
-        return addressRepository.findByUserUserId(userId);
-    }
-
-    public Address getAddressById(Long userId, Long addressId) {
-
-        return addressRepository.findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new AddressNotFoundException(addressId));
-    }
-
-    public Address updateAddress(Long userId, Long addressId, Address updatedAddress) {
-
-        Address existingAddress = addressRepository
-                .findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new AddressNotFoundException(addressId));
-
-        existingAddress.setAddressLine(updatedAddress.getAddressLine());
-        existingAddress.setCity(updatedAddress.getCity());
-        existingAddress.setState(updatedAddress.getState());
-        existingAddress.setCountry(updatedAddress.getCountry());
-
-        return addressRepository.save(existingAddress);
-    }
-
-    public void deleteAddress(Long userId, Long addressId) {
-
-        Address address = addressRepository
-                .findByAddressIdAndUserUserId(addressId, userId)
-                .orElseThrow(() -> new AddressNotFoundException(addressId));
-
-        addressRepository.delete(address);
-    }
+    void deleteAddress(Long userId, Long addressId);
 }
